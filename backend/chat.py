@@ -65,7 +65,7 @@ def answer_question(question, recent_turns, program):
             history_messages.append(AIMessage(content=content))
     messages = [system_message, *history_messages, HumanMessage(content=question)]
 
-    primary_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+    primary_model = "gemini-3.5-flash-lite"
     fallback_models = [
         "gemini-3.6-flash",
         "gemini-3.8-flash",
