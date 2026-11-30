@@ -67,8 +67,12 @@ def answer_question(question, recent_turns, program):
 
     primary_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
     fallback_models = [
-        "gemini-3.5-flash",
+        "gemini-3.6-flash",
         "gemini-3.8-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-4-hydrogen",
+        "gemini-3-flash-preview",
+        "gemma-4-31b-it",
     ]
     fallback_models = [name for name in fallback_models if name != primary_model]
     model_names = list(dict.fromkeys([primary_model, *fallback_models]))
