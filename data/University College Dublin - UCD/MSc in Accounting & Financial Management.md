@@ -1,9 +1,28 @@
+# MSc in Accounting & Financial Management
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+UCD Smurfit's MSc Accounting & Financial Management is a one-year, full-time, 90-ECTS programme at Blackrock, with a September intake. It combines accounting, financial management, reporting, control, governance, and analytics.
+
+Current modules include Financial & ESG Reporting; Management & Environmental Accounting; Strategic Corporate Finance; Accounting for Performance and Control; Financial Risk Management; Law & Governance; and Accounting & Business Analytics. The current catalogue also lists summer options such as Advanced Financial Reporting, AI and ML in Accounting, and Managing Performance. Module availability can change.
+
+## Fees (2027/28)
+EU €16,150; non-EU €23,870. Fees may change.
+
+## Entry
+See UCD Smurfit's current application page for degree-classification, academic-background, English-language, and reference requirements; these are not fully specified in the public course summary.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Accounting &amp; Financial Management
 
 MSc (NFQ Level 9)
-
-Print
 
 Sustainable Development Goals
 
@@ -37,8 +56,6 @@ This Master's programme is delivered at our dedicated Graduate Business School c
 ##### [**LEARN MORE ABOUT THIS PROGRAMME**](https://www.smurfitschool.ie/programmes/masters/mscinaccountingandfinancialmanagement/)
 
 ## About This Course
-
-Open All Close All
 
 ### View All Modules
 
@@ -141,34 +158,10 @@ Here are the SDGs which align more visibly with this programme:
 | SDG5  <!-- image -->   | SDG8  <!-- image -->   | SDG9  <!-- image -->   | SDG 12  <!-- image -->   |
 |------------------------|------------------------|------------------------|--------------------------|
 
-### Fees, Funding and Scholarships
-
-MSc Accounting &amp; Financial Management (B714) Full Time
-EU fee per year - € 16150
-nonEU fee per year - € 23870 ****Fees are subject to change*
-
 ### Entry Requirements
 
 You may be eligible for Recognition of Prior Learning (RPL), as UCD recognises formal, informal, and/or experiential learning. RPL may be awarded to gain Admission and/or credit exemptions on a programme. Please visit the [UCD Registry RPL web page](https://www.ucd.ie/registry/prospectivestudents/admissions/rpl/) for further information. Any exceptions are also listed on this webpage.
 
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **Yes**
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Accounting &amp; Financial Management*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                                                                             |
-|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **B714**  Accounting &amp; Financial Management  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Taught UCD Michael Smurfit Graduate Business School  Closed |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/?banner=UCDSmurfitBanner&eventGroup=ucdsmurfit) [Events](https://crm.ucd.ie/apply/s/?redirection=event)
+## Official sources
+- [UCD Accounting & Financial Management course, modules and fees](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B714&p_tag=PROG)
+- [UCD Smurfit programme information](https://www.smurfitschool.ie/programmes/masters/mscinaccountingfinancialmanagement/)

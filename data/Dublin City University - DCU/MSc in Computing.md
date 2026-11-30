@@ -1,57 +1,24 @@
 # MSc in Computing
 
-## Course Details
+University: Dublin City University
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
 
-Course Code:
+## Programme and syllabus
+DCU's MSc in Computing (DC836) is an NFQ level 9 programme with September and January entry. It is one year full time or two years part time. Students choose a specialism/major and complete advanced computing study and project work. The precise major and module offerings are set out in the current DCU course catalogue and module specification; confirm the intake-specific list before applying.
 
-DC836 September &amp; January Intakes
+## Fees
+The DCU course page lists full-time fees of EU €8,100 and non-EU €25,000. Fees can change annually; check the fees page for the applicable year.
 
-Course Type:
+## Entry and deadlines
+The page lists EU applicants for September intake until 31 July 2027 and non-EU until 1 July 2027, or until places fill. January deadlines may be earlier. Check current degree, programming, and English-language requirements with DCU.
 
-Postgraduate
+## Detailed programme content retained from the official course page
 
-NFQ Level:
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
-9
-
-Delivery Modes
-
-Full-Time
-
-Part-Time
-
-Duration
-
-FT-1 Year, PT-2 Years
-
-Phone:
-
-+353 (0) 1
-
-700 5257
-
-Email:
-
-irina.tal@dcu.ie
-
-- [Overview](#prospectus-overview)
-- [Careers &amp; Further Options](#prospectus-careers)
-- [Entry Requirements](#prospectus-requirements)
-- [Structure](#prospectus-structure)
-- [Fees &amp; Funding](#prospectus-fees)
-- [How To Apply](#prospectus-apply)
-- [Life On Campus](#prospectus-campus)
-- [FAQs](#prospectus-faqs)
-
-Postgraduate students chatting on the stairs in the Polaris building, DCU Glasnevin Campus
-
-<!-- image -->
-
-[DCU offers a diverse and transformative postgraduate experience designed to advance your career or facilitate a career change - visit our Postgraduate Hub](\postgraduate)
-
-Applications for the September intake are now closed. Applications for the January intake of this course will open shortly. In the interim, prospective applicants are encouraged to consider related programmes such as [**DC883**](https://www.dcu.ie/courses/postgraduate/school-electronic-engineering/meng-electronic-and-computer-engineering) [**or DC877**](https://www.dcu.ie/courses/postgraduate/school-electronic-engineering/msc-electronic-computer-technology) , which offer alternative pathways in complementary areas.
-
-[The video provider requires that you accept marketing and statistics cookies in order to view this video.](javascript:Cookiebot.renew())
+# MSc in Computing
 
 ## Overview
 
@@ -249,77 +216,6 @@ Over the duration of the programme, students will develop employment-enhancing s
 
 - SSE Practicum (30 ECTS)
 
-## Fees and Funding
-
-Fees Icon
-
-<!-- image -->
-
-### Fees
-
-Faculty of Engineering &amp; Computing International Scholarship
-
-This scholarship is available for Non-EU applicants who have received an offer to study on eligible postgraduate programmes in the Faculty of Engineering and Computing. Successful recipients will receive a €5,000 fee reduction on the full-time 2026-2027 Non-EU Tuition fee.
-All programme fees are per annum and subject to an annual increase.
-
-[Full time](#collapse-prospectus-fees-1)
-
-EU Status Fee
-
-€7,900
-
-Non EU Fee.
-
-€25,000
-
-[Part time](#collapse-prospectus-fees-2)
-
-EU Status Fee Part-time
-
-See Modular Fees
-
-[Click here for all DCU Fees Information](\current-fees-schedule)
-
-## How To Apply
-
-How To Apply Icon
-
-<!-- image -->
-
-[Make an Application](#collapse-prospectus-apply-7)
-
-**To apply for this programme:**
-
-All applicants should apply [here.](https://dcuie2.elluciancrmrecruit.com/Apply)
-
-Here's a [**quick step by step guide**](\sites\default\files\inline-files\How%20to%20Apply_29.pdf) if you need help with your application:
-
-• Please submit certified **academic transcripts** for all years of study at college or university in original language, with certified English translations.
-
-• Where an applicant is in their final year of their undergraduate degree, please submit certified transcripts for all years completed to date.
-
-• If applicable, evidence of **competence in the English language** as per DCU entry requirements. Please see link [http://www.dcu.ie/registry/english.shtml](http://www.dcu.ie/registry/english.shtml)
-
-**Application Deadlines**
-
-**September 2026 Entry Term is closed for applications.**
-
-**January Start Applications will open on August 10th 2026.**
-
-Applications will be accepted on a rolling basis until the programme is full or until the following date:
-
-- **Applications are now closed.**
-
-Note applicants who require a study visa for the purposes of studying at DCU, are advised to apply as early as possible.
-
-**Application Queries** For **EU** applicant queries, please visit [https://www.dcu.ie/registry/eu-postgraduate-taught-admissions](https://www.dcu.ie/registry/eu-postgraduate-taught-admissions) or email [postgraduateadmissions@dcu.ie](mailto:postgraduateadmissions@dcu.ie) For **non EU** applicant queries, please visit [https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate](https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate) or email [internationaladmissions@dcu.ie](mailto:internationaladmissions@dcu.ie)
-
-**Commencement of Programme**
-
-The programme commences in September 2026. If applying for the Spring 2027 term then this programme will commence in January 2027.
-
-[Register with us &amp; let us keep in touch](https://www.dcu.ie/studentrecruitment/keepintouch)
-
 ## Life On Campus
 
 Life on Campus
@@ -384,38 +280,11 @@ DCU Glasnevin Campus
 
 [Glasnevin Campus](\campus-maps#bootstrap1)
 
-## FAQs
-
-FAQ Icon
-
-<!-- image -->
-
-[Faculty FAQs](#collapse-accordion-310471-1)
-
-**Is DCU all one campus?**
-
-DCU is a multi campus university - the Glasnevin, St Patrick's and All Hallows *campuses. The St Patrick's campus is where the Education courses are taught and some of the subjects from the BA Joint Honours degree. There is a 20-25 minute walk between the campuses but there are buses and bikes available to go between them also.*
-
-[*Click here to see maps of all of our campuses*](\commsteam\our-campuses)
-
-**If I'm studying on the St Patrick's campus, can I use the library and sports centre on the Glasnevin campus?**
-
-*Yes, all facilities such as sports and accommodation are open for all DCU students to avail of.*
-
-**Are there libraries in DCU and if they have wifi and work stations?**
-
-We have a brand [new state of the art four floor library on our St. Patrick's Campus](\library\floor-plan-oreilly-library) which complements the [existing library on the Glasnevin campus.](\library\floor-plan-cregan-library) There is free wifi, work stations as well as desktop computers.
-
-**Does DCU provide accommodation?**
-
-DCU does have on-campus accommodation for undergraduate and postgraduate students, and you can find out more and apply [via the Accommodation Office webpage](https://www.dcuaccommodation.ie/accommodation) .
-
 # DCU English Language Requirements for Non-Native Speakers of English
 
 Applicants must provide evidence of competence in the English language. The minimum standards for entry to DCU are outlined below.
 
 *Please note these webpages are currently being updated and will be finalised shortly. If you require any clarification on english language requirements, please contact the admissions team.
-
 
 [Engineering and Computing](#collapse-accordion-235981-1)
 
@@ -455,7 +324,10 @@ This may include:
 - Applicants who have completed their undergraduate degree in the past two years, in a country where English is the official language.
 - Applicants who have recently lived in a country where English is the official language for at least four years and been employed in a professional role that required a high level of written and verbal communication. Applicants will be required to provide specific documentation to evidence this e.g. residency documentation, employer statement.
 
-
 ###### Last updated:
 
 4 days 19 hours ago
+
+## Official sources
+- [DCU MSc Computing](https://www.dcu.ie/courses/postgraduate/school-computing/msc-computing)
+- [DCU postgraduate fees](https://www.dcu.ie/fees/postgraduate-fees-2027-28)

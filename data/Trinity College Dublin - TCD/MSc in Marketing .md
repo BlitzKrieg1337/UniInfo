@@ -1,3 +1,24 @@
+# MSc in Marketing
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's MSc in Marketing is a 12-month, full-time programme beginning in September. The curriculum covers marketing management, consumer behaviour, brand management, digital communications, research methods, storytelling, and applied consultancy. Students complete either a dissertation or a company project; elective availability varies.
+
+The published 2026/27 module list includes Advertising Management, Entrepreneurship, Marketing Management, Marketing & Society, Research Methods, Strategic Storytelling, Brand Management, Consumer Behaviour, Digital Marketing Communication, and a marketing design consultancy project. Electives have included digital business, social and e-commerce, and sales management. Confirm the 2027/28 selection with Trinity.
+
+## Fees (2027/28)
+EU €16,575; non-EU €24,600 for year one. Student levies and charges may be additional; fees can change.
+
+## Entry
+Designed for graduates in business, marketing, or a related field. Consult the current admissions page for degree standard, English requirements, application documents, and deadlines.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 ## Marketing (M.Sc.)
 
@@ -49,32 +70,6 @@ We aim to produce graduates who will become future change-makers and who seek to
 
 This intensive programme is designed to equip students with the skills they need to succeed in their choice of marketing career. Students will learn key marketing specialisms such as strategy and branding as well as developing skills in the areas of communication, planning and analysis, social media marketing and data analytics.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-60 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Ronika Chakrabarti
-
-#### Closing Date
-
-31 July 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants are required to posses a minimum 2.1 Honours degree or international equivalent. They should also have two academic referees (applicants with work experience can instead provide one academic and one professional referee).
@@ -85,37 +80,6 @@ Applicants whose first language is not English and were not educated in the lang
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band C (Higher Entry)** English language requirements. For more details of qualifications that meet Band C, see the English Language Requirements page [here.](https://www.tcd.ie/study/english-language-requirements/)
 
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Marketing (M.Sc.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-MARK-1F09&code2=0017) [*31/Jul/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-MARK-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8963204
-
-### Email
-
-[business.masters@tcd.ie](mailto:business.masters@tcd.ie)
-
-### Website
-
-[www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-
 ## MSc Marketing Curriculum
 
 The programme consists of 11 taught modules (10 core and 1 elective), assessed through a blend of written examinations and continuous coursework. Taught modules run across two terms: Michaelmas Term (September-December) and Hilary Term (January-April). The final Trinity Term (April-August) is dedicated to your dissertation or company project.
@@ -125,7 +89,7 @@ The programme consists of 11 taught modules (10 core and 1 elective), assessed t
 | **Core**                      | - [Marketing Management](#MM) - [Data Analytics &amp; Market Research](#DAMR) - [Marketing &amp; Society](#MS) - [Advertising Management](#AM) - [Entrepreneurship &amp; Innovation](#EI) - [Research Methods](#RM) | - [Consumer Behaviour](#CB) - [Brand Management](#BM) - [Digital Marketing Communication](#DMC) - [Marketing Design Consultancy Project](#MDCP) | - [Dissertation or Company Project](#MDCP) |
 | **Electives**  *(Choose one)* |                                                                                                                                                                                                                     | - [Digital Business Modules](#DBM) - [E-Commerce](#EC) - [Sales Management](#SM)                                                                |                                            |
 
-*Note: Modules offered each academic year are subject to change. The modules listed above and below are the modules and timetable for 2025/2026.*
+Historical syllabus detail: the detailed module descriptions below reflect the 2025/26 page capture. The updated 2026/27 curriculum summary appears above; confirm 2027/28 availability with Trinity.
 
 ## Module Descriptions
 
@@ -352,3 +316,8 @@ Bring your learning to life with a self-directed research or consultancy experie
 - **Deliver impact:** Produce a polished dissertation or report that meets academic standards and/or adds value to a partner organisation.
 
 [ [Back to Top](#BBT) ]
+
+## Official sources
+- [Trinity MSc Marketing overview](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/programme-overview/)
+- [Marketing modules and timetable](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/timetables-and-modules/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

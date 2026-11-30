@@ -1,9 +1,28 @@
+# MSc in Finance
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+UCD Smurfit's MSc Finance is a 90-ECTS graduate taught programme, offered full time over one year (B269) or part time over two years (B270), with a September intake. The programme combines financial theory, quantitative analysis, financial management, and applied work.
+
+The current catalogue lists core modules including Financial Econometrics, Financial Theory, Derivative Securities, Financial Analysis, and Capital Markets & Instruments. Spring and summer options vary; the catalogue includes strategic finance, structured finance, business communications, private equity and startup finance, climate finance and law, and approved internship or research-project options. Module availability can change by year.
+
+## Fees (published for 2027 entry)
+Full time: EU €19,995; non-EU €29,565. Part time: EU €10,235 in each of years 1 and 2; non-EU €14,785 in year 1 and €14,495 in year 2. Continuation fees can apply. Fees may change.
+
+## Entry
+See the current UCD/Smurfit application page for degree classification, quantitative preparation, English-language evidence, references, and any country-specific requirements.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Finance
 
 MSc (NFQ Level 9)
-
-Print
 
 Sustainable Development Goals
 
@@ -42,8 +61,6 @@ This Master's programme is delivered at our dedicated Graduate Business School c
 ##### [LEARN MORE ABOUT THIS PROGRAMME](https://www.smurfitschool.ie/programmes/masters/mscinfinance/)
 
 ## About This Course
-
-Open All Close All
 
 ### View All Modules
 
@@ -172,45 +189,10 @@ Here are the SDGs which align more visibly with this programme:
 | SDG5  <!-- image -->   | SDG8  <!-- image -->   | SDG9  <!-- image -->   | SDG 12  <!-- image -->   |
 |------------------------|------------------------|------------------------|--------------------------|
 
-### Fees, Funding and Scholarships
-
-MSc Finance (B269) Full Time
-EU fee per year - € 19990 ba nonEU fee per year - € 28980 ba MSc Finance (B270) Part Time
-EU Year 1 - € 10230 ba nonEU Year 1 - € 14490 ba EU Year 2 - € 10230 ba nonEU Year 2 - € 14070 ba EU/NONEU Year 3 - € 2570 ba ba
-
-"Continuation fees apply Where a student fails to complete their programme in the prescribed time a continuation fee will apply to modules carried in subsequent years."
-
-****Fees are subject to change*
-
 ### Entry Requirements
 
 You may be eligible for Recognition of Prior Learning (RPL), as UCD recognises formal, informal, and/or experiential learning. RPL may be awarded to gain Admission and/or credit exemptions on a programme. Please visit the [UCD Registry RPL web page](https://www.ucd.ie/registry/prospectivestudents/admissions/rpl/) for further information. Any exceptions are also listed on this webpage.
 
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **Yes**
-
-Part Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EEA) applicants: **No**
-
-Non-EU students cannot typically study part-time in Ireland if they require a student visa, as student permission is granted for full-time courses on the [Interim List of Eligible Programmes](https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/interim-list-of-eligible-programmes-ilep/) (ILEP). Non-EU students who are not residents of Ireland can apply for part-time courses that are 100% online, and in this case, a visa is not required.
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Finance*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                                                                                                                                     |
-|--------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **B269**  Finance  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Taught UCD Michael Smurfit Graduate Business School  [Apply](https://crm.ucd.ie/apply/s/?ptat_id=37545)                                           |
-| showAudience-audienceEU showAudience-audienceInt | **B270**  Finance  *Master of Science*  **Part-Time**  Commencing September 2026  Graduate Taught UCD Michael Smurfit Graduate Business School  Not available to International applicants [Apply](https://crm.ucd.ie/apply/s/?ptat_id=37546) |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/?banner=UCDSmurfitBanner&eventGroup=ucdsmurfit) [Events](https://crm.ucd.ie/apply/s/?redirection=event)
+## Official sources
+- [UCD Finance course and module catalogue](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B269&p_tag=COURSE)
+- [UCD Smurfit Finance programme](https://www.smurfitschool.ie/programmes/masters/mscinfinance/)

@@ -1,9 +1,30 @@
+# PhD in Economics
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and doctoral training
+UCD Economics runs a four-year full-time MLitt/PhD route. All students first enter the MLitt phase in year 1, which consists of six core modules in microeconomics, macroeconomics, and econometrics. Students who pass with an average grade of B (3.4 GPA) transfer to the PhD register for years 2–4 and conduct independent research. A transfer seminar in December of year 3 is required to progress to the final stage.
+
+Students receive a preliminary supervisor during year 1; final supervision is agreed after coursework based on mutual research interests. A Research Studies Panel supports each student, and students present regularly at a weekly PhD seminar. The School highlights strengths in labour economics, behavioural economics, international trade, and economic history. Research areas outside these strengths may be considered if supervision is available.
+
+## Entry and application
+Applicants must hold a master's degree in Economics comparable to UCD's MSc programmes. The School looks for a 2:1 or equivalent in an Economics MSc, strong quantitative preparation, English-language evidence where applicable, and two academic references. The application includes transcripts, CV, and a 1–1.5-page research proposal with up to three JEL codes. Applicants apply to the MLitt route (W115 full time / W160 part time); successful students transfer to the PhD register after the first-year coursework. The School advises applicants not to contact potential supervisors before applying.
+
+For the 2027 entry cycle, applications opened 1 October 2026 and are scheduled to close in August 2027. The scholarship consideration deadline is 24 January 2027. Dates can change or close early.
+
+## Fees and funding
+The application page currently shows 2025/26 fees only: full-time EU €7,130 and non-EU €13,730; part-time EU €4,710 and non-EU €9,200. The 2027/28 fee is not published there yet, so confirm the current research fee with UCD before relying on these older figures. The School offers merit-based scholarships that include a fee waiver and €25,000 annual tax-free stipend; the page says students are expected to tutor one course per term. Scholarship numbers are limited.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Economics
 
 PhD (NFQ Level 10)
-
-Print
 
 This course is available through the following application route(s)
 
@@ -20,8 +41,6 @@ Level:
 Graduate Research
 Award:
 Doctor of Philosophy
-Next Intake:
-May
 Curricular information is subject to change.
 
 ### *Direct entry to W134 Economics (PhD) PT 6 Years*
@@ -37,9 +56,6 @@ Level:
 Graduate Research
 Award:
 Doctor of Philosophy
-Next Intake:
-May
-
 Curricular information is subject to change.
 
 [Apply Now](#Apply)
@@ -52,11 +68,9 @@ UCD School of Economics runs a thriving PhD programme that offers rigorous train
 
 ## About This Course
 
-Open All Close All
-
 ### View All Modules
 
-Below is a list of all modules offered for this degree in the current academic year. Click on the module to discover what you will learn in the module, how you will learn and assessment feedback profile amongst other information.
+The detailed module list retained below comes from an earlier UCD catalogue capture (module links point to 2025). Treat it as an example of doctoral training subjects, not a confirmed 2027/28 module schedule. Confirm current training choices with the School and supervisor.
 
 Incoming Stage 1 undergraduates can usually select an Elective in the Spring Trimester. Most continuing undergraduate students can select up to two Elective modules (10 Credits) per stage. There is also the possibility to take up to 10 extra Elective credits.
 
@@ -237,45 +251,10 @@ Spring
 
 2.5
 
-### Fees, Funding and Scholarships
-
-PhD Economics (W133) Full Time
-EU fee per year - € 7130
-EU fee per year - € 7130
-EU fee per year - € 7130
-nonEU fee per year - € 13730
-nonEU fee per year - € 13730
-nonEU fee per year - € 13730
-
-PhD Economics (W134) Part Time
-nonEU fee per year - € 9200
-nonEU fee per year - € 9200
-nonEU fee per year - € 9200
-EU fee per year - € 4710
-EU fee per year - € 4710
-EU fee per year - € 4710 ****Fees are subject to change*
-
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **No**
-
-Part Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EEA) applicants: **No**
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Economics*** **:**
-
-| ROWCLASS   | Apply to   |
-|------------|------------|
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/) [Events](https://crm.ucd.ie/apply/s/?redirection=event)
+## Official sources
+- [UCD School of Economics PhD information](https://www.ucd.ie/economics/study/phd/)
+- [UCD PhD programme structure](https://www.ucd.ie/economics/study/phd/programmestructure/)
+- [UCD Economics application, fees and funding](https://www.ucd.ie/economics/study/phd/application/)
+- [UCD Economics supervision and research areas](https://www.ucd.ie/economics/study/phd/supervision/)
+- [UCD Economics PhD handbook](https://www.ucd.ie/economics/filestoreupload/phd_handbook_sept%202023.pdf)
+- [UCD fees](https://www.ucd.ie/students/fees/)

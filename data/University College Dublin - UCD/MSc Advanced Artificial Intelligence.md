@@ -1,13 +1,32 @@
+# MSc Advanced Artificial Intelligence
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+UCD's MSc Advanced Artificial Intelligence (T413) is a one-year, full-time, on-campus programme, September intake, 90 ECTS. Students complete core AI study, application options, and a final-term pathway: internship, dissertation, or team AI project. Internship and dissertation places are competitive and not guaranteed.
+
+Core modules include Foundations of Deep Learning; Applied AI in Vision & Imaging; Responsible AI; Advanced ML; Optimisation; AI and Ethics; Advanced Generative AI & LLMs; and ML System Deployment. Application options include Human-Centred AI, AI for Time Series, AI for Health, Agentic AI, Speech and Audio, Quantum Machine Learning, Recommender Systems, Information Visualisation, and Bayesian Analysis. Module choices can change by year.
+
+## Fees and scholarships (2027/28)
+EU €9,920; non-EU €33,055. UCD Computer Science lists limited EU fee waivers for 2027/28; award numbers, eligibility, and deadline are on the linked waiver page. Fees and awards can change.
+
+## Entry
+Normally a 2:1 in computer science, engineering, informatics, AI, mathematics, physics, or a related discipline, with prior AI/ML/data-science study, programming, and mathematics. IELTS 6.5 with no band below 6.0 or equivalent. A 2:2 plus at least two years of relevant AI/data-science experience may be considered under the stated alternative route. Admission is competitive.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 ## Explore UCD
 
 [UCD Home &gt;](https://www.ucd.ie/)
 
-
 # Advanced Artificial Intelligence
 
 MSc (NFQ Level 9)
-
-Print
 
 Internships Opportunity
 
@@ -21,12 +40,6 @@ Curricular information is subject to change.
 
 [Apply Now](#Apply)
 
-##### ***  This programme is now closed for all Admissions.   The application system will reopen for 2027/2028 intake in October 2026. ***
-
-This programme is designed for individuals with a basic understanding of AI who are eager to delve into cutting-edge topics. It offers an excellent opportunity to explore the latest advancements in machine learning, including deep learning, generative AI, large language models and optimisation. Students will learn to use their AI skills ethically and responsibly. Students in this programme will also be taught to apply their knowledge to real-world challenges in computer vision, healthcare, speech/audio, time series and recommender systems. They will learn from world-class faculty renowned for their ground breaking AI research, and immerse themselves in a vibrant community of like-minded peers.
-
-*Unfortunately, due to the competitive nature of the MSc Advanced Artificial Intelligence FT T413 and the limited number of places available, it is inevitable that some very well-qualified students will be disappointed. Meeting minimum requirements does not guarantee an offer in this programme.*
-
 ##### Faculty Profile
 
 UCD's School of Computer Science has a large number of faculty members actively engaged in AI research. In collaboration with research and innovation centres Rinn Artificial Intelligence, [SFI Centre for Research Training in Machine Learning (ML-Labs)](https://www.ml-labs.ie/) and [CeADAR, Ireland's Centre For](https://ceadar.ie/) [Applied AI](http://ceadar.ie/) , we form one of Ireland's leading hubs for AI research. We provide cutting-edge AI education, empowering students to assume leadership roles in this transformative field.
@@ -36,8 +49,6 @@ Hear from some of our current students below [Video 1](https://youtu.be/VtJrDMhs
 [Email Us](mailto:advancedai@ucd.ie?subject=Question%20about%20MSc%20Advanced%20AI&body=%3Cfrom%20course%20catalogue%20page%3E)
 
 ## About This Course
-
-Open All Close All
 
 ### What Will I Learn?
 
@@ -243,39 +254,6 @@ Spring
 
 5
 
-### Testimonial
-
-**Nora Sebrani** *Graduate* I liked how the course modules aren't restricted to textbooks but instead incorporate cutting-edge AI research as engaging readings. Active discussions were always encouraged in class, whether about coursework or topics we found interesting and useful beyond it. I would also include that the Module Coordinators and TAs for each module put a lot of effort into teaching and supporting students, and it's clear they were carefully selected for the curriculum, as they truly know what they're talking about.
-
-**José Ramón Morera Campos** *Graduate* I was drawn to the MSc in Advanced Artificial Intelligence because of its distinctive curriculum, offering a wide range of modules that cover cutting- edge topics. Throughout the course, many of the assessments took the form of hands-on group projects, which I particularly valued as they allowed me to put theory into practice, learn directly from experts, and build a strong project portfolio. I also found the opportunity to attend seminars extremely valuable, as they provided direct exposure to ongoing research and insights from experts across the network of research centres affiliated with UCD.
-
-### Fees, Funding and Scholarships
-
-Advanced Artificial Intelligence (T413) Full Time
-EU fee per year - € 9720
-nonEU fee per year - € 31780 ****Fees are subject to change*
-
-**EU Scholarships**
-
-We are pleased to announce that the fee waivers for our 2025/2026 full-time EU students (including Ireland) have been allocated.
-Those awarded will be given a full or partial fee waiver for the programme. It does not include a stipend or other funding (i.e. for accommodation).
-
-The following fee waivers are available:
-
-1. One full and one 50% fee waiver to be the ambassadors for the MSc in Advanced AI programme.
-
-2. One full and one 50% fee waiver to be the female ambassadors for the MSc in Advanced AI programme.
-
-These fee waivers are open to applicants who qualify for the EU fee rate. The awards will be made to students with outstanding undergraduate records.
-
-**Application Deadline: TBC**
-
-[Please read the terms and conditions here](https://www.ucd.ie/cs/study/postgraduate/mscinadvancedaifeewaiversforeustudents/) (https://www.ucd.ie/cs/study/postgraduate/mscinadvancedaifeewaiversforeustudents/)
-
-Questions about the Fee Waiver or the programme? Please email advancedai@ucd.ie **International Students** Details on International scholarships which are not directly associated with The School of Computer Science can be found here: [https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/](https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/)
-
-**Additional opportunities** If you are a current UCD student or an EU Student, you can explore the range of scholarships available on the [UCD Scholarships and Awards page](http://www.ucd.ie/scholarships/) .
-
 ### Entry Requirements
 
 Students entering this programme are expected to have a 2:1 honours bachelor's degree, or its international equivalent, in Computer Science or Computer/Electronic Engineering or Informatics or Artificial Intelligence or Mathematics or Physics. In addition, the student must meet all of the below requirements:
@@ -292,72 +270,6 @@ No Garda vetting, health screening, fitness to practise is required.
 
 You may be eligible for Recognition of Prior Learning (RPL), as UCD recognises formal, informal, and/or experiential learning. RPL may be awarded to gain Admission and/or credit exemptions on a programme. Please visit the [UCD Registry RPL web page](https://www.ucd.ie/registry/prospectivestudents/admissions/rpl/) for further information. Any exceptions are also listed on this webpage.
 
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **Yes**
-
-***This programme is closed for non-EU applicants effective 26th February 2026. Please note that if you are non-EU and submit an application after this date, it will not be processed.*** Unfortunately, due to the competitive nature of the MSc Advanced Artificial Intelligence FT T413 and the limited number of places available, it is inevitable that some very well-qualified students will be disappointed. Meeting minimum requirements does not guarantee an offer in this programme.
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Advanced Artificial Intelligence*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                           |
-|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **T413**  Advanced Artificial Intelligence  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Taught  Closed |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/) [Events](https://crm.ucd.ie/apply/s/?redirection=event) [Download Brochure](https://www.ucd.ie/science/t4media/ucdscience_grad_courses.pdf?utm_source=course_catalogue)
-
-##### University College Dublin
-
-- Belfield,
-- Dublin 4, Ireland.
-
-- T: +353 1 716 7777
-
-- ©2023 All Rights Reserved.
-
-###### Useful Links
-
-- [A - Z](\a-z)
-- [Gaeilge san Ollscoil](\ucdgaeilge)
-- [Privacy](\privacy)
-- [Cookie Policy](\cookie-policy)
-- [Acceptable Use Policy](\acceptableusepolicy)
-- [Disclaimer](\disclaimer)
-- [Freedom of Information](\foi)
-- [Accessibility](\accessibility)
-
-##### Connect with UCD
-
-- [Facebook](https://www.facebook.com/universitycollegedublin)
-- [Instagram](https://instagram.com/universitycollegedublin)
-- [Twitter](https://twitter.com/ucddublin)
-- [YouTube](https://www.youtube.com/user/myucd)
-- [LinkedIn](https://linkedin.com/school/university-college-dublin/)
-
-##### Ask a Question:
-
-Fill in the following details:
-
-First
-
-First Name
-
-Last Name
-
-Last Name
-
-Email
-
-Email
-
-Nationality
+## Official sources
+- [UCD Advanced AI course and 2027 modules](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?ACYR=2027&MAJR=T413&p_tag=PROG)
+- [UCD Computer Science EU fee waivers](https://www.ucd.ie/cs/study/postgraduate/mscinadvancedaifeewaiversforeustudents/)

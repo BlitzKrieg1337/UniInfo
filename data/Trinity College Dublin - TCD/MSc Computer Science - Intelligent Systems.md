@@ -1,3 +1,29 @@
+# MSc Computer Science - Intelligent Systems
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+The MSc Computer Science - Intelligent Systems is a one-year, full-time, 90-ECTS programme. Teaching runs in two semesters; students then complete a 30-ECTS individual research dissertation. Students who complete 60 ECTS of taught modules without the dissertation may be eligible to exit with a postgraduate diploma.
+
+### Core modules
+All students take Advanced Software Engineering (10 ECTS), Machine Learning (5), Research and Innovation Methods (5), Artificial Intelligence (5), Information Retrieval and Web Search (5), Text Analytics (5), Adaptive Applications (5), and Knowledge and Data Engineering (5), followed by the dissertation (30).
+
+### Elective module pool
+Published options include Optimisation Algorithms for Data Analysis, Applied Statistical Modelling, Data Analytics, Data Visualisation, Internet of Things, Next Generation Networks, Security and Privacy, Urban Computing, Scalable Computing, Distributed Systems, Computer Vision, Computer Graphics, Real-Time Rendering, Real-Time Animation, Extended Reality, Mathematics of Light and Sound, and Machine Learning Applications to Radio and Optical Networks. Elective availability depends on the yearly timetable and prerequisites.
+
+## Fees (2027/28)
+The Trinity MSc Computer Science fee listing is €9,140 EU and €28,760 non-EU for year one. Student levies and charges may be additional; fees can change.
+
+## Entry
+The School normally requires at least a 2.1 honours degree in computing or a related discipline and evidence of programming ability. Applicants may be asked to complete a programming test; IELTS 6.5/equivalent is listed in the School requirements. Check current application dates and supporting documents.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 # Computer Science - Intelligent Systems (M.Sc./P.Grad.Dip)
 
 NFQ Level 9
@@ -48,36 +74,6 @@ Please note that the course is updated on an annual basis and some minor changes
 
 The M.Sc in Computer Science at Trinity College Dublin offers an exciting focus on Intelligent Systems, equipping students to thrive in a fast-changing digital world.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-30 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Coordinator
-
-Gaye Stevens
-
-#### Course Director
-
-Professor Doug Leith (Course Director) / Dr. John Dingliana (Co-Director for Admissions)
-
-#### Closing Date
-
-30 June 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants must provide the following:
@@ -93,49 +89,8 @@ All applicants whose first language is not English will be required to provide a
 
 Applications missing an English certificate may be rejected or experience delays in processing.
 
-## Course Fees
-
-Academic Year	|School	 | Course Name	|Course Code	|Fee Profile Code	|Mode	|Duration (Years)	|EU Student Fee - Year 1	|Non-EU Student Fee - Year 1
-| 2026/27         | School of Computer Science & Statistics                 | Master in Science in Computer Science                                                                                      | PTCS-MCSC-1F                | PTCS-MCSC-1F         | Full-Time                         | 1                  | 	€8,840.00                 | €27,790.00                    |
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Computer Science - Intelligent Systems (M.Sc./P.Grad.Dip) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTCS-MINS-1F09&code2=0017) [*30/JUN/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTCS-MINS-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8961765
-
-### Email
-
-[postgraduate@scss.tcd.ie](mailto:postgraduate@scss.tcd.ie)
-
-### Website
-
-[www.tcd.ie/scss/courses/postgraduate/computer-science/intelligent-systems-ai](https://www.tcd.ie/scss/courses/postgraduate/computer-science/intelligent-systems-ai/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-Related Courses
-
-[Computer Science - Augmented and Virtual Reality (M.Sc./P.Grad.Dip)](\courses\postgraduate\courses\computer-science---augmented-and-virtual-reality--mscpgraddip)
-
-[Computer Science - Data Science (M.Sc./P.Grad.Dip)](\courses\postgraduate\courses\computer-science---data-science--mscpgraddip)
-
-[Computer Science - Future Networked Systems (M.Sc./P.Grad.Dip)](\courses\postgraduate\courses\computer-science---future-networked-systems--mscpgraddip)
-
-[Interactive Digital Media (M.Sc.)](\courses\postgraduate\courses\interactive-digital-media-msc)
-
-[Statistics and Data Science (Online) P.Grad.Cert.](\courses\postgraduate\courses\statistics-and-data-science-online-pgradcert)
-
-[Statistics and Sustainability (M.Sc. / P.Grad.Dip.)](\courses\postgraduate\courses\statistics-and-sustainability-msc--pgraddip)
+## Official sources
+- [Intelligent Systems course information](https://www.tcd.ie/scss/courses/postgraduate/computer-science/intelligent-systems-ai/)
+- [Intelligent Systems core and elective module descriptions](https://teaching.scss.tcd.ie/m-sc-computer-science-intelligent-systems/)
+- [Trinity Computer Science application requirements](https://www.tcd.ie/scss/courses/postgraduate/computer-science/application-requirements/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

@@ -1,9 +1,28 @@
+# MSc in Computational Physics
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Computational Physics is a 90-ECTS graduate taught MSc. F120 is one year full time; F121 is two years part time. The programme combines computational methods, numerical modelling, and a substantial research project. Students work with the programme director to agree suitable module choices.
+
+The current catalogue includes Bio-inspired Technologies as a core module. Suggested options include Introduction to Artificial Intelligence, parallel computing, nano-optics/biophotonics, physics of nanomaterials, computational biophysics, nanoscale simulations, advanced machine learning, applied optics, nanomechanics, and advanced statistical physics. The research project may carry 30, 45, or 60 credits depending on the agreed study plan.
+
+## Fees (2027/28 catalogue)
+F120: EU €10,670; non-EU €29,500. F121: EU €5,265; non-EU €14,755. Fees are subject to change.
+
+## Entry
+Applicants need a strong physics background or a related discipline with significant physics content, normally at least an upper-second-class honours degree. A 2:2 may be considered in special circumstances. English requirement listed: IELTS 6.5, no band below 6.0, or equivalent.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Computational Physics
 
 MSc (NFQ Level 9)
-
-Print
 
 Internships Opportunity
 
@@ -41,8 +60,6 @@ The programme is aimed at students with a strong background in Physics or relate
 - Students help design their own curricula (negotiated structure)
 
 ## About This Course
-
-Open All Close All
 
 ### What Will I Learn?
 
@@ -301,24 +318,6 @@ Summer
 
 30
 
-### Testimonial
-
-**Faculty Profile**
-
-**Associate Professor Nicolae-Viorel Buchete, UCD School of Physics &amp; UCD Institute for Discovery** Ongoing research projects in his group at UCD are concerned with statistical mechanics and conformational dynamics of biomolecular systems, protein folding, amyloid aggregation, structural aspects of systems biology and bioinformatics, and with multiscale modelling of biomolecules and complex fluids.
-
-### Fees, Funding and Scholarships
-
-Computational Physics (F120) Full Time
-EU fee per year - € 10670
-nonEU fee per year - € 29500
-
-MSc Computational Physics (F121) Part Time
-EU fee per year - € 5265
-nonEU fee per year - € 14755 ****Fees are subject to change*
-
-Tuition fee information is available on the [UCD Fees website](http://www.ucd.ie/fees) . Please note that UCD offers a number of graduate scholarships for full-time, self-funding international students, holding an offer of a place on a UCD graduate degree programme. For further information please visit [International Scholarships](https://www.ucd.ie/global/scholarships/) .
-
 ### Entry Requirements
 
 This programme is intended for applicants who have a strong background in physics, chemistry, engineering, material sciences or a related discipline with a significant physics content. An upper second class honours or international equivalent is required. In special circumstances, students with a strong physics background and 2.2 class honours may be accepted.
@@ -331,27 +330,6 @@ Students meeting the programme's academic entry requirements but not the English
 
 You may be eligible for Recognition of Prior Learning (RPL), as UCD recognises formal, informal, and/or experiential learning. RPL may be awarded to gain Admission and/or credit exemptions on a programme. Please visit the [UCD Registry RPL web page](https://www.ucd.ie/registry/prospectivestudents/admissions/rpl/) for further information. Any exceptions are also listed on this webpage.
 
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **Yes**
-
-This programme is ideal for any graduate with a strong background in Physics, Mathematics or a related Natural Science, wishing to learn how to convert a mathematical model of a physical system into accurate and robust computer programs that can capture quantitatively its behaviour.
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Computational Physics*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                                                                                                      |
-|--------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **F120**  Computational Physics  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Taught  [Apply](https://crm.ucd.ie/apply/s/?ptat_id=36428)                                           |
-| showAudience-audienceEU showAudience-audienceInt | **F121**  Computational Physics  *Master of Science*  **Part-Time**  Commencing September 2026  Graduate Taught  Not available to International applicants [Apply](https://crm.ucd.ie/apply/s/?ptat_id=36429) |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/) [Events](https://crm.ucd.ie/apply/s/?redirection=event) [Download Brochure Download Brochure](https://www.ucd.ie/science/t4media/ucdscience_grad_courses.pdf?utm_source=course_catalogue)
+## Official sources
+- [UCD Computational Physics course, modules and fees](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=F120&p_tag=COURSE)
+- [UCD Computational Physics programme](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=F120&p_tag=PROG)

@@ -1,0 +1,200 @@
+[
+  {
+    "program_id": "ucd-phd-economics",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "PhD in Economics",
+    "file": "data/University College Dublin - UCD/PHD in Economics.md",
+    "source_url": "https://www.ucd.ie/economics/study/phd/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-finance",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Finance",
+    "file": "data/University College Dublin - UCD/MSc in Finance.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B269&p_tag=COURSE",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-digital-marketing",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Digital Marketing",
+    "file": "data/University College Dublin - UCD/MSc in Digital Marketing.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B424&p_tag=COURSE",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-computer-science",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Computer Science",
+    "file": "data/University College Dublin - UCD/MSc in Computer Science.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=T102&p_tag=COURSE",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-computational-physics",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Computational Physics",
+    "file": "data/University College Dublin - UCD/MSc in Computational Physics.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=F120&p_tag=COURSE",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-business-analytics",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Business Analytics",
+    "file": "data/University College Dublin - UCD/Msc in Business Analytics.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B154&p_tag=PROG",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-accounting-financial-management",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc in Accounting & Financial Management",
+    "file": "data/University College Dublin - UCD/MSc in Accounting & Financial Management.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B714&p_tag=PROG",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "ucd-msc-advanced-artificial-intelligence",
+    "university_id": "ucd",
+    "university": "University College Dublin",
+    "program": "MSc Advanced Artificial Intelligence",
+    "file": "data/University College Dublin - UCD/MSc Advanced Artificial Intelligence.md",
+    "source_url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?ACYR=2027&MAJR=T413&p_tag=PROG",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-marketing",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc in Marketing",
+    "file": "data/Trinity College Dublin - TCD/MSc in Marketing .md",
+    "source_url": "https://www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/programme-overview/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-international-management",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc in International Management",
+    "file": "data/Trinity College Dublin - TCD/MSc in International Management.md",
+    "source_url": "https://www.tcd.ie/business/programmes/masters-programmes/msc-in-international-management/programme-overview/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-financial-risk-management",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc in Financial Risk Management",
+    "file": "data/Trinity College Dublin - TCD/MSc in Financial Risk Management.md",
+    "source_url": "https://www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management/programme-overview/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-finance",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc in Finance",
+    "file": "data/Trinity College Dublin - TCD/MSc in Finance.md",
+    "source_url": "https://www.tcd.ie/courses/postgraduate/courses/finance-msc/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-economics",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc in Economics",
+    "file": "data/Trinity College Dublin - TCD/MSc in Econimics.md",
+    "source_url": "https://www.tcd.ie/courses/postgraduate/courses/economics-msc--pgraddip/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-computer-science-intelligent-systems",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc Computer Science - Intelligent Systems",
+    "file": "data/Trinity College Dublin - TCD/MSc Computer Science - Intelligent Systems.md",
+    "source_url": "https://www.tcd.ie/scss/courses/postgraduate/computer-science/intelligent-systems-ai/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-msc-computer-science-data-science",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "MSc Computer Science - Data Science",
+    "file": "data/Trinity College Dublin - TCD/MSc Computer Science - Data Science.md",
+    "source_url": "https://www.tcd.ie/courses/postgraduate/courses/computer-science---data-science--mscpgraddip/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-mba",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "Master in Business Administration",
+    "file": "data/Trinity College Dublin - TCD/Master in Business Administration.md",
+    "source_url": "https://www.tcd.ie/business/programmes/mba/full-time-mba/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "tcd-llm-laws",
+    "university_id": "tcd",
+    "university": "Trinity College Dublin",
+    "program": "LL.M. Laws",
+    "file": "data/Trinity College Dublin - TCD/LL.M. Laws .md",
+    "source_url": "https://www.tcd.ie/courses/postgraduate/courses/laws-llm/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "dcu-msc-finance",
+    "university_id": "dcu",
+    "university": "Dublin City University",
+    "program": "MSc in Finance",
+    "file": "data/Dublin City University - DCU/MSc in Finance.md",
+    "source_url": "https://business.dcu.ie/course/finance/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "dcu-msc-digital-marketing",
+    "university_id": "dcu",
+    "university": "Dublin City University",
+    "program": "MSc in Digital Marketing",
+    "file": "data/Dublin City University - DCU/MSc in Digital Marketing.md",
+    "source_url": "https://business.dcu.ie/course/msc-in-digital-marketing/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "dcu-msc-computing",
+    "university_id": "dcu",
+    "university": "Dublin City University",
+    "program": "MSc in Computing",
+    "file": "data/Dublin City University - DCU/MSc in Computing.md",
+    "source_url": "https://www.dcu.ie/courses/postgraduate/school-computing/msc-computing",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "dcu-msc-business-analytics-ai",
+    "university_id": "dcu",
+    "university": "Dublin City University",
+    "program": "MSc in Business Analytics and Artificial Intelligence",
+    "file": "data/Dublin City University - DCU/MSc in Business Analytics and Artificial Intelligence.md",
+    "source_url": "https://business.dcu.ie/course/msc-in-business-analytics/",
+    "last_verified_at": "2026-11-29"
+  },
+  {
+    "program_id": "dcu-msc-accounting",
+    "university_id": "dcu",
+    "university": "Dublin City University",
+    "program": "MSc in Accounting",
+    "file": "data/Dublin City University - DCU/MSc in Accounting.md",
+    "source_url": "https://business.dcu.ie/course/msc-in-accounting/",
+    "last_verified_at": "2026-11-29"
+  }
+]

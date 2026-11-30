@@ -1,3 +1,25 @@
+# MSc in International Management
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's MSc in International Management is a 12-month, full-time programme beginning in September. The current published structure has eight taught modules followed by a 30-ECTS International Consultancy Project. Core study includes Strategy & Global Business, International Corporate Responsibility & Sustainability, International HRM, leadership and strategy, and an international residency week.
+
+Electives have included Global Brand Management, International Marketing, Global Supply Chain Management, Applied International Strategy, International Sales, Global Logistics, international finance, and Data Analytics & AI. The exact offering is set annually.
+
+## Fees (2027/28)
+EU €17,150; non-EU €25,150 for year one, plus any applicable student levies and charges.
+
+## Entry
+Check the current programme application page for degree, English-language, work-experience (if applicable), and document requirements.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 ## International Management (M.Sc.)
 
 NFQ Level 9
@@ -13,8 +35,6 @@ Toggle menu
 [Overview](#course-overview) [Course Details](#course-details) [Fees](#course-fees) [Admissions Requirements](#admissions-requirements) [Register your Interest](#register-interest) [Apply](#apply)
 
 ## Overview
-
-## Due to a high volume of applications, the course closing deadline has been brought forward.
 
 ## Course Overview
 
@@ -48,32 +68,6 @@ We aim to produce graduates who will become future change-makers and who seek to
 
 This International Management (M.Sc.) programme is designed for those in their early career who have an undergraduate degree in business or a related discipline. We focus on developing young managers who want to pursue international careers.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-70 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Sinéad Monaghan
-
-#### Closing Date
-
-14 July 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants are required to posses a minimum 2.1 Honours degree or international equivalent. They should also have two academic referees (applicants with work experience can instead provide one academic and one professional referee).
@@ -81,45 +75,6 @@ Applicants are required to posses a minimum 2.1 Honours degree or international 
 ### **English Language Requirements**
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band C (Higher Entry)** English language requirements. For more details of qualifications that meet Band C, see the English Language Requirements page [here](https://www.tcd.ie/study/english-language-requirements/) .
-
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [International Management (M.Sc.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-IMAN-1F09&code2=0017) [*14/JUL/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-IMAN-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8963204
-
-### Email
-
-[business.masters@tcd.ie](mailto:business.masters@tcd.ie)
-
-### Website
-
-[www.tcd.ie/business/programmes/masters-programmes/msc-in-international-management](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-international-management/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-<!-- image -->
-
-This course has broadened more than just my knowledge - it challenged how I think, collaborate and lead! The real-world projects and global perspective gave me the tools to pursue roles across borders and were a springboard for my next steps in my career in the business world.
-
-Stefania Alacqua
-
-Graduate
-
 
 ## MSc International Management Curriculum
 
@@ -130,7 +85,7 @@ The programme consists of 9 taught modules ( 5 core and 4 electives) , all asses
 | **Core**      | - [Strategy &amp; Global Business](#SGB) - [Ethical Business](#EB) - [International Human Resource Management](#IHR) | - [Global Brand Management](#GBM) - [Experiences in International Management](#EIM) (Company Visits, Guest Lectures &amp; International Residency Week)                                                                                           | - [International Consultancy Project](#ICP) |
 | **Electives** | - [International Digital Marketing](#IDM) - [Global Social Entrepreneurship](#GSE)                                   | - [International Trade &amp; Business](#ITB) - [Complete Leadership for Business Performance](#CLBP) - [Project Management](#PM) - [Global Supply Chain Management](#GSCM) - [Applied International Strategy](#AIS1) - [International Sales](#IS) |                                             |
 
-*Note: Modules offered each academic year are subject to change. The m odules l isted above and below are the modules and timetable for 2025/26 .*
+Historical syllabus detail: the detailed module descriptions below reflect the 2025/26 page capture. The updated 2026/27 curriculum summary appears above; confirm 2027/28 availability with Trinity.
 
 ## Module Descriptions
 
@@ -358,3 +313,8 @@ Tackle a real business challenge for an international organisation and deliver a
 - **Grow as a leader:** Reflect on your capabilities and build confidence as an emerging management professional.
 
 [ [Back to Top](#BBT) ]
+
+## Official sources
+- [Trinity MSc International Management overview](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-international-management/programme-overview/)
+- [International Management modules](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-international-management/timetables-and-modules/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

@@ -1,9 +1,28 @@
+# MSc in Business Analytics
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+UCD Smurfit's MSc Business Analytics is a 90-ECTS programme. B154 is one year full time; B156 is two years part time. The course develops quantitative analysis, statistics, operations research, decision modelling, and machine learning for business.
+
+Current core modules include Programming for Analytics, Statistical Methods, Introduction to Business Analytics, Optimisation in Business, Business Decision Support Systems, Technology Consulting, Decision & Behavioural Analytics, and Managing Data and AI. The summer structure offers a choice between a 15-ECTS capstone plus two options, or four option modules; listed options include Hot Topics in Analytics and Statistical and Machine Learning.
+
+## Fees (2027/28)
+Full time EU €17,750; non-EU €26,180. Part time EU €9,900 per year; non-EU €13,090 in year 1 and €12,710 in year 2. Continuation fees may apply.
+
+## Entry
+Normally a second-class honours primary degree including quantitative techniques. Business applicants should have MIS, mathematics, or other quantitative coursework. GMAT/GRE may be requested; two academic references are normally required (employer references may be used for part-time applicants).
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Business Analytics
 
 MSc (NFQ Level 9)
-
-Print
 
 Sustainable Development Goals
 
@@ -54,8 +73,6 @@ This Master's programme is delivered at our dedicated Graduate Business School c
 ##### [**LEARN MORE ABOUT THIS PROGRAMME**](https://www.smurfitschool.ie/programmes/masters/mscinbusinessanalytics/)
 
 ## About This Course
-
-Open All Close All
 
 ### View All Modules
 
@@ -136,57 +153,10 @@ Here are the SDGs which align more visibly with this programme:
 | SDG5  <!-- image -->   | SDG8  <!-- image -->   | SDG9  <!-- image -->   | SDG 12  <!-- image -->   |
 |------------------------|------------------------|------------------------|--------------------------|
 
-### Fees, Funding and Scholarships
-
-MSc Business Analytics (B154) Full Time
-EU Year 1 - € 17750 ba nonEU Year 1 - € 26180 ba MSc Business Analytics (B156) Part Time
-EU Year 1 - € 9900 ba nonEU Year 1 - € 13090 ba EU Year 2 - € 9900 ba nonEU Year 2 - € 12710 ba ba
-
-"Continuation fees apply Where a student fails to complete their programme in the prescribed time a continuation fee will apply to modules carried in subsequent years."
-
-****Fees are subject to change*
-
 ### Entry Requirements
 
 You may be eligible for Recognition of Prior Learning (RPL), as UCD recognises formal, informal, and/or experiential learning. RPL may be awarded to gain Admission and/or credit exemptions on a programme. Please visit the [UCD Registry RPL web page](https://www.ucd.ie/registry/prospectivestudents/admissions/rpl/) for further information. Any exceptions are also listed on this webpage.
 
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **Yes**
-
-Part Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EEA) applicants: **Yes**
-
-Non-EU students cannot typically study part-time in Ireland if they require a student visa, as student permission is granted for full-time courses on the [Interim List of Eligible Programmes](https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/interim-list-of-eligible-programmes-ilep/) (ILEP). Non-EU students who are not residents of Ireland can apply for part-time courses that are 100% online, and in this case, a visa is not required.
-
-This programme is suitable for graduates from technical disciplines such as, engineering, computer science and mathematics with a talent for and interest in finding mathematical or computer solutions to business problems. It is also suitable for business graduates who have studied Management Information Systems (MIS) subjects. The student profile also includes people with practical experience, who often use the programme to redirect their career.
-
-Entry Requirements:
-
-A minimum second class honours primary degree (or equivalent) which includes quantitative techniques. For example graduates of Engineering, Computer Science, other Sciences. For Business studies background students, applicants need to have a background in MIS-Management Information Systems subjects, Maths or other quantitative courses.
-
-A student may be asked to undertake the GMAT or GRE at the Director's discretion.
-
-Two completed academic reference forms from referees who can assess your maturity, motivation and intellectual ability. Part-time students can provide employer references. [MSc Business Analytics Reference Form](http://www.smurfitschool.ie/t4cms/MSc%20Business%20Analytics%20Reference%20Form.docx)
-
-(Note that graduates of UCD Lochlann Quinn School of Business are not required to submit the reference form)
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Business Analytics*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                                                          |
-|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **B154**  Business Analytics  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Taught UCD Michael Smurfit Graduate Business School  Closed |
-| showAudience-audienceEU showAudience-audienceInt | **B156**  Business Analytics  *Master of Science*  **Part-Time**  Commencing September 2026  Graduate Taught UCD Michael Smurfit Graduate Business School  Closed |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/?banner=UCDSmurfitBanner&eventGroup=ucdsmurfit) [Events](https://crm.ucd.ie/apply/s/?redirection=event)
+## Official sources
+- [UCD Business Analytics course, modules and fees](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=B154&p_tag=PROG)
+- [UCD Smurfit Business Analytics](https://www.smurfitschool.ie/programmes/masters/mscinbusinessanalytics/)

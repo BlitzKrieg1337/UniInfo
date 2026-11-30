@@ -1,3 +1,28 @@
+# MSc Computer Science - Data Science
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+The MSc Computer Science - Data Science is a one-year, full-time, 90-ECTS programme beginning in September. It uses two teaching semesters followed by a full-time dissertation from May to August. The 2026/27 handbook lists the Data Science strand as:
+
+- Semester 1: Machine Learning; Data Analytics (part 1); Data Visualisation; Research Methods and Innovation; Scalable Computing; and one elective.
+- Semester 2: Optimisation Algorithms for Data Analysis; Data Analytics (part 2); Applied Statistical Modelling; Security and Privacy; and one elective.
+- Summer: 30-ECTS dissertation.
+
+The 2026/27 handbook also lists shared modules in Advanced Software Engineering and Research and Innovation. Module availability can change annually. The broader module pool includes Data Analytics, Machine Learning, Statistical Modelling, Optimisation, Data Visualisation, Security and Privacy, Scalable Computing, Internet of Things, Urban Computing, and Distributed Systems.
+
+## Fees (2027/28)
+The Trinity MSc Computer Science fee listing is €9,140 EU and €28,760 non-EU for year one. Student levies and charges may be additional.
+
+## Entry
+Normally at least a 2.1 honours degree in computing or a related area, with programming competence. Applicants may be asked to take a programming test. The current course page lists 30 places and a 31 January 2027 deadline; availability may close earlier. English-language requirements and documents are listed on the course page.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Computer Science - Data Science (M.Sc./P.Grad.Dip)
 
@@ -51,36 +76,6 @@ Please note that the course content is updated on an annual basis and some minor
 
 This one-year programme covers statistics, cloud computing, security, and data management, preparing you to handle, analyse, and visualise data to drive impactful decisions.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-30 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Coordinator
-
-Dr Mimi Zhang
-
-#### Course Director
-
-Professor Doug Leith (Course Director) / Dr. John Dingliana (Co-Director for Admissions)
-
-#### Closing Date
-
-30 January 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants must provide the following:
@@ -96,35 +91,8 @@ All applicants whose first language is not English will be required to provide a
 
 Applications missing an English certificate may be rejected or experience delays in processing.
 
-## Course Fees
-
-Academic Year	|School	 | Course Name	|Course Code	|Fee Profile Code	|Mode	|Duration (Years)	|EU Student Fee - Year 1	|Non-EU Student Fee - Year 1
-| 2026/27         | School of Computer Science & Statistics                 | Master in Science in Computer Science                                                                                      | PTCS-MCSC-1F                | PTCS-MCSC-1F         | Full-Time                         | 1                  | 	€8,840.00                 | €27,790.00                    |
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Computer Science - Data Science (M.Sc./P.Grad.Dip) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTCS-DASC-1F09&code2=0017) [*30/JAN/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTCS-DASC-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8961765
-
-### Email
-
-[postgraduate@scss.tcd.ie](mailto:postgraduate@scss.tcd.ie)
-
-### Website
-
-[www.scss.tcd.ie/postgraduate/msc-cs/data- science-strand.php](https://www.tcd.ie/scss/courses/postgraduate/computer-science/data-science/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
+## Official sources
+- [Trinity Data Science course](https://www.tcd.ie/courses/postgraduate/courses/computer-science---data-science--mscpgraddip/)
+- [2026/27 MSc Computer Science handbook](https://teaching.scss.tcd.ie/wp-content/uploads/sites/10/2026/09/MSc-Computer-Science-Handbook-26-27-1.pdf)
+- [Trinity postgraduate Computer Science course information](https://www.tcd.ie/scss/courses/postgraduate/computer-science/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

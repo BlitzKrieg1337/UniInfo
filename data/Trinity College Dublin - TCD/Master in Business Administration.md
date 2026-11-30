@@ -1,3 +1,22 @@
+# Master in Business Administration
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's full-time MBA is a one-year intensive programme. It combines core management study, company-based strategic project work, electives, and an optional international residency. Core curriculum areas include management and organisations, accounting, leadership, strategy, corporate finance, marketing, sustainability, operations, entrepreneurship, international business, technology, analytics and AI, human resources, innovation, and negotiation.
+
+## Fees (2027/28)
+The published full-time MBA tuition is €37,300. Application fee and deposit are separate; Trinity levies and charges may also apply. Confirm the total with the current MBA fee page.
+
+## Entry
+The current MBA FAQ lists IELTS 7.0 with no band below 6.5 where English testing is required. Applicants should consult Trinity for current work-experience, degree, reference, and admissions-test requirements.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 ## Master in Business Administration (M.B.A.)
 
@@ -63,28 +82,6 @@ We aim to produce graduates who will become future change-makers and who seek to
 
 Find out why three world-renowned athletes; Annalise Murphy (Sailing Olympian), Aifric Keogh (Rowing Olympian), and Jamie Heaslip (Former Leinster rugby player), chose Trinity College Dublin for their MBA and what they enjoy about the programme.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Sheila Cannon, Amanda Shantz and Eimear Nolan
-
-#### Closing Date
-
-30 July 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants are required to posses a minimum 2.1 Honours degree or international equivalent. They should also have two academic referees (applicants with work experience can instead provide one academic and one professional referee).
@@ -94,35 +91,6 @@ Applicants whose first language is not English and were not educated in the lang
 ### **English Language Requirements**
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band C (Higher Entry)** English language requirements. For more details of qualifications that meet Band C, see the English Language Requirements page [here.](https://www.tcd.ie/study/english-language-requirements/)
-
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8963204
-
-### Email
-
-[thetrinitymba@tcd.ie](mailto:thetrinitymba@tcd.ie)
-
-### Website
-
-[www.tcd.ie/business/programmes/mba/full-time-mba/](https://www.tcd.ie/business/programmes/mba/full-time-mba/)
-
-[www.tcd.ie/business/programmes/mba/part-time-mba/](https://www.tcd.ie/business/programmes/mba/part-time-mba/)
-
-[www.tcd.ie/business/programmes/mba/flexible-executive-mba/](https://www.tcd.ie/business/programmes/mba/flexible-executive-mba/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
 
 ## Curriculum
 
@@ -461,7 +429,6 @@ Broadening to the wider economy, the module explores the dynamics of the short-r
 - Formulate, defend, and critically evaluate business strategies by synthesizing micro and macroeconomic analysis and stress-testing underlying assumptions against potential scenarios. 
 - Cultivate an economic intuition that enables proactive leadership, allowing you to anticipate risks, identify opportunities, and make strategically resilient decisions ahead of the competition.
 
-
 ## Entry criteria
 
 - A degree, professional qualification or track record of business achievement.
@@ -482,298 +449,6 @@ Simply upload your CV and LinkedIn profile on our website, and a member of our A
 
 [Contact Us](https://landing.tbs.tcd.ie/contactusform_website) [Apply Now](https://trinity.gomovein.com/locallogin/5bae47fe8ba3287ef72ea102/eng) [Download Brochure](https://landing.tbs.tcd.ie/ft-mba-brochure)
 
-## MBA Student Spotlight - Application Advice - Ben Donahue
-
-Full-Time MBA student Ben Donahue sat down with us to give his tips and advice about applying for the Trinity MBA.
-
-## Admissions Process
-
-We have a four-step admissions process.
-
-### 1 - Complete Your Online Application
-
-- C omplete all sections of the online application form.
-- Include 2 professional references to showcase your skills and experience.
-- Upload your CV.
-- Upload your degree certificate or transcript of your results.
-- IELTS or TOEFL score report (if English is not your native language).
-- Complete an asynchronous assessment.
-- Upload a GMAT** or GRE score report OR test date if you have not yet undertaken a test.
-- Submit your application and pay the application fee (€40).
-
-We operate a rolling admissions process with no fixed deadline , but places are limited, so early application is strongly advised .
-
-### 2 - Attend an Interview with a Member of our Admissions Team
-
-- Successful candidates will be asked to meet a member of our admissions team to discuss their background and motivations.
-- This is a great opportunity to explore the MBA programme in greater detail and address any questions you may have.
-
-### 3 - Receive a Conditional or Full Offer
-
-- A conditional offer is awarded to a successful candidate to provisionally book their place on the Trinity MBA while they meet the condition(s) of their offer. For example, a candidate may be requested to undertake a GMAT test or perhaps an English Language Test.
-- A full offer is awarded to a successful candidate that meets all requirements of entry. Scholarship applicants are also informed of their scholarship award at this time and the candidate is given a set period to accept or decline their offer.
-
-### 4 - Pay your Deposit
-
-- Pay your deposit and meet the conditions to secure your place. Please note that the deposit is non-refundable.
-
-## FAQs
-
-Our FAQs are a helpful resource for students with questions about applying.
-
-### Before You Apply
-
-### Who is the Full-Time MBA designed for?
-
-The Trinity Full-Time MBA is designed for professionals who are ready to step away from full-time work for an intensive year of leadership, personal and career development. The programme is suited to candidates who want to accelerate their career, change sector or function, build international networks, and develop the skills to lead with impact.
-
-### How do I know if the Full-Time MBA is right for me?
-
-The Full-Time MBA may be right for you if you have professional or managerial experience, strong leadership potential, and a clear motivation for undertaking a transformational business programme. If you are unsure whether your background is suitable, we recommend booking a consultation with the MBA Admissions Team, who can review your CV and advise on your next steps.
-
-### When should I apply?
-
-Applications are reviewed on a rolling basis, and places are limited, so we strongly recommend applying as early as possible. Early application is especially important if you wish to be considered for scholarships, need time to arrange a visa, or are relocating to Dublin.
-
-### Is there an application deadline?
-
-The Trinity MBA operates a rolling admissions process and does not have one fixed application deadline. However, the class size is deliberately kept small, so early application is strongly advised. Applications may close once the programme is full.
-
-### Can I speak to someone before applying?
-
-Yes. Prospective applicants are encouraged to contact the MBA Admissions Team before applying. You can upload your CV and LinkedIn profile, and a member of the team will advise you on your eligibility and application readiness.
-
-### Are interviews a part of the admissions process?
-
-Yes, an interview is part of the admissions requirement and we strongly recommend a visit to the school as part of your selection process if possible.
-
-### What is the minimum work experience requirement?
-
-We require applicants to have a minimum of 3 years professional work experience.
-
-### What is the deadline for applying to your programme?
-
-Applications are reviewed on a rolling basis. As we deliberately keep our class size small (45 to 50 students), we strongly recommend early application.
-
-### What is the minimum GMAT score?
-
-The typical GMAT of an incoming MBA ranges between 600 and 650. The GMAT is only one of the many criteria used to select applicants, however, we will not normally admit an applicant with a score below 550 or equivalent GMAT Focus score. *To compare GMAT scores with the GMAT Focus edition, please click* [HERE](https://t.sidekickopen69.com/s3t/c/5/f18dQhb0V1-gmb8cFvctW1R3BxJ59hl3kW7_k2841CXdp3VPwNb47tC8R_W2dykg68K4Wdr101?te=W3R5hFj4cm2zwW4mKLS-3_RvXCW3Fbt5S3Kchm7W4cgzhc3zhlVdW43P29J1GzPpZW4fJg0T1LDJ-wW49KwrN4hJTXVW49Rlbf41QW58W3NBbV54hLr_Xf3Fbtzy04&si=8000000003047317&pi=c73474bb-6280-4667-a8c6-95649f3b9c5b) *to access the official concordance table.*
-
-[Take our GMAT Mini Quiz](https://www.mba.com/gmat-mini-quiz?utm_campaign=Global_All_Mini-Quiz_11Apr2016&utm_medium=referral&utm_source=trinity-dublin)
-
-### Entry Requirements
-
-### What are the entry requirements for the Full-Time MBA?
-
-Applicants are expected to have a degree, professional qualification or a strong track record of business achievement. Applicants should also have a minimum of 3 years' professional or managerial work experience.
-
-### Do I need a business degree to apply?
-
-No. You do not need to have a business degree to apply. The Trinity MBA welcomes candidates from a wide range of academic, professional and sector backgrounds. Your application will be assessed holistically, including your professional experience, academic background, leadership potential, references, interview and overall fit for the programme.
-
-### What is the minimum work experience requirement?
-
-Applicants must have a minimum of 3 years' professional work experience. Managerial or leadership experience is valued, but applicants from different career paths and sectors are welcome to apply.
-
-### Can I apply if I do not have a degree?
-
-Applicants are normally expected to have a degree or professional qualification. However, candidates with a strong track record of business achievement may also be considered. If you are unsure whether your experience meets the entry criteria, please contact the MBA Admissions Team before applying.
-
-### What qualities does Trinity look for in MBA candidates?
-
-Candidates are assessed on a range of factors, including professional experience, academic achievements, leadership potential, motivation for pursuing an MBA, business ethics, references, interview performance and overall contribution to the MBA cohort.
-
-### GMAT, GRE and Executive Assessment
-
-### Do I need a GMAT or GRE score to apply?
-
-A valid GMAT Focus Edition or GRE score is not required at the point of application. However, it may be requested as part of the admissions review process.
-
-### Can I submit my application before taking the GMAT or GRE?
-
-Yes. You can submit your application before taking the GMAT or GRE. If your application is successful, you may receive a conditional offer requiring you to complete the relevant test.
-
-[Take our GMAT Mini Quiz](https://www.mba.com/gmat-mini-quiz?utm_campaign=Global_All_Mini-Quiz_11Apr2016&utm_medium=referral&utm_source=trinity-dublin)
-
-### What GMAT, GRE or Executive Assessment score is required?
-
-The typical GMAT of an incoming MBA ranges between 600 and 650. The GMAT is only one of the many criteria used to select applicants, however, we will not normally admit an applicant with a score below 550 or equivalent GMAT Focus score. *To compare GMAT scores with the GMAT Focus edition, please click* [HERE](https://t.sidekickopen69.com/s3t/c/5/f18dQhb0V1-gmb8cFvctW1R3BxJ59hl3kW7_k2841CXdp3VPwNb47tC8R_W2dykg68K4Wdr101?te=W3R5hFj4cm2zwW4mKLS-3_RvXCW3Fbt5S3Kchm7W4cgzhc3zhlVdW43P29J1GzPpZW4fJg0T1LDJ-wW49KwrN4hJTXVW49Rlbf41QW58W3NBbV54hLr_Xf3Fbtzy04&si=8000000003047317&pi=c73474bb-6280-4667-a8c6-95649f3b9c5b) *to access the official concordance table.*
-
-[Take our GMAT Mini Quiz](https://www.mba.com/gmat-mini-quiz?utm_campaign=Global_All_Mini-Quiz_11Apr2016&utm_medium=referral&utm_source=trinity-dublin)
-
-### Can the GMAT or GRE requirement be waived?
-
-Yes, in some cases. The Trinity MBA Admissions Team may waive the test requirement for applicants whose academic or professional background demonstrates strong quantitative and analytical ability. Waivers are considered at the discretion of the MBA Admissions Team, usually after reviewing the application and speaking with the candidate.
-
-### Which test should I take: GMAT, GRE or Executive Assessment?
-
-The MBA Admissions Team can advise you on which test is most appropriate for your profile. If you are unsure whether a test will be required, we recommend submitting your application or contacting the Admissions Team for guidance.
-
-### Application Documents
-
-### What documents do I need to apply?
-
-You will need to complete the online application form and upload the required supporting documents. These typically include:
-
-- CV
-- Degree certificate or academic transcript
-- 2 professional references
-- English language test score, if required
-- GMAT, GRE or Executive Assessment score, if requested or already available
-- Asynchronous assessment, as part of the application process
-
-The current admissions process also asks applicants to complete an asynchronous assessment and submit the €40 application fee.
-
-### Do I need academic or professional references?
-
-The Full-Time MBA requires 2 professional references. These should help demonstrate your skills, experience, leadership potential and suitability for the programme.
-
-### What should I include in my CV?
-
-Your CV should clearly outline your education, professional experience, leadership responsibilities, achievements, career progression and any international, entrepreneurial, managerial or project-based experience. It should also include your current role, employer, dates of employment and key responsibilities.
-
-### Can I apply if I do not have all my documents yet?
-
-You may be able to submit your application before all requirements are complete, for example before taking a GMAT, GRE, Executive Assessment or English language test. If successful, you may receive a conditional offer requiring you to provide outstanding documents or meet specific conditions.
-
-### Can I update my application after submitting it?
-
-If you need to provide additional documents or update information after submitting your application, please contact the MBA Admissions Team and include your application details.
-
-### Application Process
-
-### How do I apply?
-
-- Complete all sections of the online application form.
-- Include 2 professional references to showcase your skills and experience.
-- Upload your CV.
-- Upload your degree certificate or transcript of your results.
-- IELTS or TOEFL score report (if English is not your native language).
-- Complete an asynchronous assessment.
-- Upload a GMAT** or GRE score report OR test date if you have not yet undertaken a test.
-- Submit your application and pay the application fee (€40).
-
-We operate a rolling admissions process with no fixed deadline, but places are limited, so early application is strongly advised.
-
-### What is the application fee?
-
-The application fee for the Full-Time MBA is currently €40.
-
-### What happens after I submit my application?
-
-Once your application and supporting documents have been received, the MBA Admissions Team will review your application. If your profile is suitable, you may be invited to an interview with a member of the Admissions Team.
-
-### How long does it take to process my application?
-
-Once all documents are received, you can typically expect to receive feedback within 10 working days.
-
-### Is the application process competitive?
-
-Yes. The Trinity MBA has a deliberately small class size, and applications are reviewed carefully to build a strong, diverse and high-calibre cohort. Early application is strongly recommended.
-
-### Interview and Decision
-
-### Is there an interview as part of the admissions process?
-
-Yes. Shortlisted candidates are invited to attend an interview with a member of the MBA Admissions Team. This gives the team an opportunity to learn more about your background, motivation and goals, and it gives you the chance to ask questions about the programme. Successful candidates will be asked to meet a member of our admissions team to discuss their background and motivations.
-
-This is a great opportunity to explore the MBA programme in greater detail and address any questions you may have.
-
-### What will the interview cover?
-
-The interview will usually explore your professional experience, leadership potential, career goals, motivation for choosing the Trinity MBA and how you hope to contribute to the MBA cohort.
-
-### Do I need to visit Trinity Business School for the interview?
-
-Interviews take place online and will be arranged by the MBA Admissions team at a time suitable for you.
-
-### Understanding your offer: Conditional or Unconditional
-
-Successful applicants may receive either a conditional offer or a full offer. A conditional offer means that you have been offered a place subject to meeting specific requirements, such as submitting an English language test or GMAT result. A full offer means that you have met all of the requirements for admission to the programme.
-
-### How do I accept my offer?
-
-If you receive an unconditional offer for a place on the programme you will be given up to 10 working days to decide if you wish to accept your offer. If you choose to accept your offer, the MBA admissions team will provide you with information on the next steps to pay your deposit and secure your place on the programme.
-
-### Fees, Deposit and Scholarships
-
-### What is the tuition fee for the Full-Time MBA?
-
-The current Full-Time MBA tuition fee is €37,300.
-
-### Is a deposit required?
-
-Yes. A €1,500 non-refundable deposit is required when accepting your place.
-
-### Can I pay my fees in instalments?
-
-Yes. Students can pay the full tuition fee in September or pay in 2 instalments, in September and January.
-
-### Are scholarships available?
-
-Yes. Trinity Business School offers a limited number of [scholarships](https://www.tcd.ie/business/programmes/mba/full-time-mba/fees--scholarships/) for talented applicants. Scholarships recognise academic and professional excellence, leadership potential, diversity and the ability to act as an ambassador for the school. C
-
-### How do I apply for a scholarship?
-
-Scholarship applications must be submitted when applying for a place on the programme. Applicants should complete and upload the scholarship application form as part of their MBA application.
-
-### What scholarships are available?
-
-Current scholarship opportunities include the Trinity MBA Merit Scholarship, the Trinity MBA 30% Club Scholarship for Women in Leadership, the Séamus McDermott Entrepreneurship Scholarship, Social Impact Scholarships and the Trinity MBA Alumni Bursary. Availability, values and deadlines may vary, so applicants should review the Fees &amp; Scholarships page before applying.
-
-### When will I find out if I have received a scholarship?
-
-Scholarship applicants are informed of their scholarship outcome at unconditional offer stage, where applicable. Scholarship decisions are assessed alongside the candidate's application, references, CV, academic achievements and interview performance.
-
-### English Language Requirements
-
-### Is there an English language requirement?
-
-Yes, if English is not your native language or if your previous education was not completed through English, you may need to provide proof of English proficiency.
-
-### What English language scores are accepted?
-
-The accepted scores currently listed for the Full-Time MBA are IELTS 7.0 with no band below 6.5, TOEFL 100 with no score below 23, Pearson Test of English Academic 75 with no score below 69, or Duolingo 130 with no section below 110.
-
-### Can I apply before taking an English language test?
-
-Yes. You may be able to apply before taking your English language test. If your application is successful, you may receive a conditional offer requiring you to submit an accepted English language score.
-
-### Can the English language requirement be waived?
-
-This may depend on your educational background and the language of instruction of your previous degree. If you believe you may meet the English language requirement through previous study, please contact the MBA Admissions Team for guidance.
-
-### After Receiving an Offer
-
-### How do I secure my place?
-
-To secure your place, you must accept your offer, pay the non-refundable deposit pf €1,500. Only unconditional offer holders are invited to pay a deposit for the MBA programme.
-
-### Is the deposit refundable?
-
-No. The deposit is non-refundable.
-
-### What should I do if I need a visa?
-
-International applicants who require a visa should apply as early as possible to allow time for admissions processing, offer acceptance, fee payment, visa documentation and relocation arrangements. If you have visa queries, please email [tcdglobalroom@tcd.ie](mailto:tcdglobalroom@tcd.ie) .
-
-### Who can I contact if I have questions?
-
-If you are unsure about your eligibility, application documents, test requirements or scholarships, please contact the MBA Admissions Team. You can also book a consultation to discuss your profile and next steps by emailing: [TheTrinityMBA@tcd.ie](mailto:TheTrinityMBA@tcd.ie)
-
-
-## Fees
-
-### Full Time MBA Tuition Fee: €37,300
-
-### How to Pay:
-
-- €40 application fee
-- €1,500 non-refundable deposit on acceptance of your place
-- Students can pay the entire fee in September or in two instalments: September and January
-
-For more information on tuition fees, please visit Academic Registry's [Fees and Payment](https://www.tcd.ie/academicregistry/fees-and-payments/) page.
-
 ## Scholarships
 
 Trinity Business School offer significant scholarship funding to a limited number of talented applicants. This is to promote gender, geographic and sector diversity, alongside recognition for academic and professional excellence. Successful applicants will need to demonstrate their ability to fulfil future ambassadorial duties for the School.
@@ -781,12 +456,6 @@ Trinity Business School offer significant scholarship funding to a limited numbe
 Scholarship applications must be made when submitting your application for a place on the programme.
 
 [Download Scholarship Application Form](\media\tcd\business\pdfs\mba_scholarship_app_form_17-(1).doc)
-
-## The Trinity MBA - Scholarships &amp; Fees - Tips &amp; Advice
-
-The Trinity MBA Admissions Manager Eoghan O'Sullivan shares his tips and advice on applying for an MBA scholarship and also the paying of fees.
-
-[Apply Now](https://trinity.gomovein.com/locallogin/5bae47fe8ba3287ef72ea102/eng)
 
 ## Explore Trinity MBA Scholarship opportunities:
 
@@ -831,3 +500,8 @@ Closing date: Trinity MBA Social Impact Scholarships are awarded on a rolling ba
 Four bursaries, valued at €5,000 are available for members of the Trinity Alumni community
 
 Closing date: Trinity MBA Alumni Bursaries are awarded on a rolling basis and a limited number are available. To avoid disappointment, early application is highly recommended. TCD alumni who submit a Trinity MBA application will be considered for one of the bursaries.
+
+## Official sources
+- [Trinity Full-time MBA](https://www.tcd.ie/business/programmes/mba/full-time-mba/)
+- [MBA curriculum](https://www.tcd.ie/business/programmes/mba/full-time-mba/curriculum/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)
