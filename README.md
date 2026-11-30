@@ -76,94 +76,14 @@ UniInfo/
 
 ## Program catalog and source data
 
-`backend/programs.json` supplies the university and program choices shown in the UI. It also maps each program ID to its Markdown file and official source URL. The Markdown files under `data/` contain the curated course information used for ingestion. The catalog records a last-verified date so source material can be reviewed later.
+`backend/programs.json` supplies the university and program choices shown in the UI. It also maps each program ID to its Markdown file and official source URL. The Markdown files under `data/` hold the curated information used to ground answers. The catalog records a last-verified date so source material can be reviewed later.
 
-Pinecone records contain the text chunk, source URL, university ID, program ID, and content hash. The two IDs scope retrieval to the chosen course. The content hash lets ingestion replace an older version of one program without deleting other programs in the namespace.
-
-## Pinecone setup and ingestion
-
-Create the Pinecone index in the Pinecone console before ingesting. Configure the integrated embedding model on a string field named `chunk_text` (the current index setup uses `llama-text-embed-v2`, 1024 dimensions, cosine similarity). The application connects to an existing index; it does not create one.
-
-Set `PINECONE_API_KEY`, `PINECONE_INDEX_NAME`, and `PINECONE_NAMESPACE` in `backend/.env`. The namespace defaults to `uniinfo`.
-
-From the repository root, first preview the full catalog. Preview mode does not write to Pinecone:
-
-```powershell
-.\backend\.venv\Scripts\python.exe backend\ingest.py --all
-```
-
-Review the program names, source paths, hashes, and chunk counts. To upload the catalog:
-
-```powershell
-.\backend\.venv\Scripts\python.exe backend\ingest.py --all --apply
-```
-
-To preview or upload one program, use its `program_id` from `backend/programs.json`:
-
-```powershell
-.\backend\.venv\Scripts\python.exe backend\ingest.py --program "YOUR_PROGRAM_ID"
-.\backend\.venv\Scripts\python.exe backend\ingest.py --program "YOUR_PROGRAM_ID" --apply
-```
-
-Ingestion validates the selected Markdown sources before writing. For each selected program it uploads the new chunks, then removes older chunks for that same program. Other programs in the namespace are left untouched.
-
-## Local setup
-
-### Requirements
+## Requirements
 
 - Python 3.10 or later
 - Node.js and npm
-- A Pinecone index configured as described above
+- A Pinecone index
 - A Google AI API key for Gemini
-
-### 1. Create the Python environment and install dependencies
-
-Run these commands from the repository root in PowerShell:
-
-```powershell
-py -m venv backend\.venv
-.\backend\.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
-Copy-Item backend\.env.example backend\.env
-Copy-Item frontend\.env.example frontend\.env
-```
-
-Fill in the values in `backend/.env`. Never commit this file or share API keys publicly.
-
-Required backend settings:
-
-```env
-PINECONE_API_KEY=...
-PINECONE_INDEX_NAME=uniinfo
-PINECONE_NAMESPACE=uniinfo
-GOOGLE_API_KEY=...
-GEMINI_MODEL=gemini-3.5-flash-lite
-GEMINI_FALLBACK_MODELS=gemini-3.5-flash,gemini-3.8-flash
-ALLOWED_ORIGINS=http://localhost:5173
-```
-
-LangSmith settings in `backend/.env.example` are optional. The frontend API URL defaults to `http://localhost:8000`; `frontend/.env.example` shows the `VITE_API_BASE_URL` setting.
-
-### 2. Start the backend
-
-From the repository root, in one terminal:
-
-```powershell
-.\backend\.venv\Scripts\python.exe -m uvicorn main:app --app-dir backend --reload
-```
-
-The API runs at `http://localhost:8000`. Check `http://localhost:8000/health` for a healthy response. Interactive API documentation is at `http://localhost:8000/docs`.
-
-### 3. Start the frontend
-
-In a second terminal:
-
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-
-Open the local Vite URL shown in the terminal, normally `http://localhost:5173`.
 
 ## API endpoints
 
@@ -172,18 +92,6 @@ Open the local Vite URL shown in the terminal, normally `http://localhost:5173`.
 | `GET` | `/health` | Health check used by the frontend and hosting service |
 | `GET` | `/api/programs` | Lists available universities and programs |
 | `POST` | `/api/chat` | Retrieves program excerpts and generates an answer |
-
-## Deployment
-
-The frontend and API are deployed separately:
-
-1. Deploy `backend/` as a Python web service on Render. Use `pip install -r requirements.txt` as the build command and `uvicorn main:app --host 0.0.0.0 --port $PORT` as the start command. Set the backend environment variables in Render and configure `/health` as the health-check path.
-2. Deploy `frontend/` to Vercel with `npm run build` and `dist` as the output directory. Set `VITE_API_BASE_URL` to the Render API URL.
-3. Set the backend's `ALLOWED_ORIGINS` to the frontend's exact deployed origin.
-
-For branch testing, deploy the `uniinfo-v2` branch as a Vercel Preview and connect a separate Render service to that branch. Keep the existing production deployment on its current branch until the preview is tested.
-
-The connection capsule reports when the API is connecting, waking, connected, or unavailable. Free hosting may sleep while idle, so the first request after a quiet period can take longer.
 
 ## Evaluation and observability
 
