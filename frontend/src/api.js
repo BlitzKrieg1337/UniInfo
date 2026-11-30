@@ -1,10 +1,13 @@
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
-async function request(path, options = {}) {
+async function request(path, options = {}, timeoutMs) {
   let response;
   let payload;
   const controller = new AbortController();
-  const timeout = window.setTimeout(() => controller.abort(), path === "/api/chat" ? 60000 : 15000);
+  const timeout = window.setTimeout(
+    () => controller.abort(),
+    timeoutMs ?? (path === "/api/chat" ? 120000 : 15000),
+  );
   try {
     response = await fetch(API_BASE_URL + path, {
       ...options,
@@ -37,6 +40,10 @@ async function request(path, options = {}) {
 
 export function getPrograms() {
   return request("/api/programs");
+}
+
+export function checkHealth() {
+  return request("/health", {}, 8000);
 }
 
 export function askQuestion(payload) {

@@ -1,8 +1,9 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { askQuestion, getPrograms } from "./api.js";
+import { askQuestion, checkHealth, getPrograms } from "./api.js";
 import { AppMark } from "./components/BrandMark.jsx";
 import { UniversityPicker, MobileProgramPicker } from "./components/ProgramPickers.jsx";
 import { Message } from "./components/ChatMessages.jsx";
+import { StatusCapsule } from "./components/StatusCapsule.jsx";
 const suggestions = [
   { icon: "01", title: "Entry requirements", question: "What are the entry requirements for this program?" },
   { icon: "02", title: "Tuition and fees", question: "What tuition fees are listed for this program?" },
@@ -12,7 +13,7 @@ const suggestions = [
 export default function App() {
   const [programs, setPrograms] = useState([]);
   const [programsLoading, setProgramsLoading] = useState(true);
-  const [programsError, setProgramsError] = useState("");
+  const [connectionStatus, setConnectionStatus] = useState("checking");
   const [selectedUniversity, setSelectedUniversity] = useState("");
   const [selectedProgramId, setSelectedProgramId] = useState("");
   const [messages, setMessages] = useState([]);
@@ -23,16 +24,52 @@ export default function App() {
   const conversationIdRef = useRef(conversationId);
   const conversationRef = useRef(null);
   const questionInputRef = useRef(null);
+  const connectionRetryRef = useRef(null);
 
   useEffect(() => {
-    getPrograms()
-      .then((data) => {
+    let cancelled = false;
+    let failures = 0;
+
+    async function connect() {
+      try {
+        await checkHealth();
+        const data = await getPrograms();
+        if (cancelled) return;
+
         setPrograms(data.programs || []);
-        setProgramsError("");
-      })
-      .catch((error) => setProgramsError(error.message))
-      .finally(() => setProgramsLoading(false));
+        setConnectionStatus("online");
+        setProgramsLoading(false);
+      } catch {
+        if (cancelled) return;
+
+        failures += 1;
+        setConnectionStatus(failures >= 6 ? "offline" : "waking");
+        connectionRetryRef.current = window.setTimeout(connect, 5000);
+      }
+    }
+
+    connect();
+    return () => {
+      cancelled = true;
+      window.clearTimeout(connectionRetryRef.current);
+    };
   }, []);
+
+  function reconnectUntilReady() {
+    window.clearTimeout(connectionRetryRef.current);
+
+    async function checkAgain() {
+      try {
+        await checkHealth();
+        setConnectionStatus("online");
+      } catch {
+        setConnectionStatus("waking");
+        connectionRetryRef.current = window.setTimeout(checkAgain, 5000);
+      }
+    }
+
+    checkAgain();
+  }
 
   useEffect(() => {
     const conversation = conversationRef.current;
@@ -108,6 +145,7 @@ export default function App() {
         setChatError(error.message);
         setMessages((current) => current.slice(0, -1));
         setQuestion(cleanQuestion);
+        reconnectUntilReady();
       }
     } finally {
       if (conversationIdRef.current === requestConversationId) setLoading(false);
@@ -121,6 +159,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
+      <StatusCapsule status={connectionStatus} />
       <aside className="sidebar">
         <a className="brand" href="/" aria-label="UniInfo home">
           <AppMark />
@@ -165,7 +204,6 @@ export default function App() {
           )}
         </div>
 
-        {programsError && <div className="sidebar-error" role="alert">{programsError}</div>}
       </aside>
 
       <main className="main-panel">
@@ -178,11 +216,7 @@ export default function App() {
               <p className="welcome-copy">
                 {ready
                   ? "Ask about requirements, fees, modules, or deadlines. Answers are grounded in the selected program's sources."
-                  : programsLoading
-                    ? "Connecting to UniInfo and loading available programs..."
-                    : programsError
-                      ? "The program list could not be loaded. Check that the backend is running, then reload this page."
-                      : "Choose a university and program to explore the details that matter for your application."}
+                  : "Choose a university and program to explore the details that matter for your application."}
               </p>
               {ready && <div className="suggestions">
                 {suggestions.map((item) => (
@@ -215,10 +249,10 @@ export default function App() {
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
               onKeyDown={(event) => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); submit(event); } }}
-              placeholder={ready ? "Ask about requirements, fees, deadlines..." : "Choose a program to start asking"}
-              disabled={!ready || loading}
+              placeholder={connectionStatus !== "online" ? "Connecting to UniInfo..." : ready ? "Ask about requirements, fees, deadlines..." : "Choose a program to start asking"}
+              disabled={!ready || loading || connectionStatus !== "online"}
             />
-            <button className="send-button" type="submit" disabled={!ready || loading || !question.trim()} aria-label="Send question">›</button>
+            <button className="send-button" type="submit" disabled={!ready || loading || connectionStatus !== "online" || !question.trim()} aria-label="Send question">›</button>
           </form>
           <div className="composer-note">UniInfo can make mistakes. Verify important details with the university.</div>
         </footer>
