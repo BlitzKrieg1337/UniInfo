@@ -1,16 +1,28 @@
+# MSc in Business Analytics and Artificial Intelligence
+
+University: Dublin City University
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+DCU Business School's MSc Business Analytics and Artificial Intelligence (DC560) is a 12-month full-time programme. It combines business decision-making with analytics, data tools, SQL/Python, machine learning, deep learning, generative AI, and applied projects. The official module catalogue publishes current module titles and assessment structure; offerings can change by intake.
+
+## Fees (2027/28)
+The DCU 2027/28 fee schedule does not show a fee against this programme yet. Its course page currently displays EU €11,900 and non-EU €23,000, but those figures may be from an earlier fee cycle. Confirm the 2027/28 amount with DCU before relying on it. The fee schedule distinguishes this programme from the older MSc Business Analytics, which is marked as not running in September 2027.
+
+## Entry and intake
+The current course listing accepts applications for September 2027 and shows the January 2027 intake as closed. A relevant degree and quantitative/technical preparation are expected; confirm the precise academic and English requirements and deadline on the live admissions page.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 ### MSc in Business Analytics and Artificial Intelligence
 
 DC538 - Sept intake / DC560 - Jan intake | Postgraduate Full Time
 
 **DURATION** 12 months
-
-**EU FEES** €11,900
-
-**NON EU FEES** €23,000
-
-**START DATE** September 2026 and January 2027
-
-**APPLICATION** Accepting Applications
 
 [APPLY NOW](https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply)
 
@@ -106,33 +118,10 @@ shield
 
 Learn GDPR, data privacy, algorithmic bias and sustainable analytics frameworks to deliver responsible, socially aligned solutions.
 
-## Programme Webinar
-
-&lt;br /&gt;
-
 ## .
 
 | [https://business.dcu.ie/wp-content/uploads/2025/04/Woo-Sung-Hollenhorst\_German\_DCU-LinkedIn-Video-Final.mp4](https://business.dcu.ie/wp-content/uploads/2025/04/Woo-Sung-Hollenhorst_German_DCU-LinkedIn-Video-Final.mp4)   | [https://business.dcu.ie/wp-content/uploads/2025/04/Alina-Bolshakova\_Russian\_1307A695-0CBF-416E-B378-A98390AB31C3.mp4](https://business.dcu.ie/wp-content/uploads/2025/04/Alina-Bolshakova_Russian_1307A695-0CBF-416E-B378-A98390AB31C3.mp4)   | [https://business.dcu.ie/wp-content/uploads/2025/04/Muireann-Ryle\_English\_MSc-BA-LinkedIn-Video.mp4](https://business.dcu.ie/wp-content/uploads/2025/04/Muireann-Ryle_English_MSc-BA-LinkedIn-Video.mp4)   | [https://business.dcu.ie/wp-content/uploads/2025/04/Torsa-Mukhter\_Italian\_Torsa-Video.mp4](https://business.dcu.ie/wp-content/uploads/2025/04/Torsa-Mukhter_Italian_Torsa-Video.mp4)   |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-
-## Our staff
-
-MSc in Business Analytics and Artificial Intelligence
-
-<!-- image -->
-
-### Dr. Mathieu Mercadier
-
-Assistant Professor in Business Analytics
-
-**Department** Enterprise &amp; Innovation
-
-**Telephone**
-
-**Email** [mathieu.mercadier@dcu.ie](mailto:mathieu.mercadier@dcu.ie)
-
-[View profile](https://business.dcu.ie/?post_type=staff&p=31591)
 
 ## Career Prospects
 
@@ -325,9 +314,6 @@ The **Applied Consultancy Project** allows students to apply the knowledge and t
 
 By engaging with real clients and real data, students bridge the gap between academic learning and professional practice-delivering insights that can create genuine business impact.
 
-
-## Fees &amp; Requirements
-
 ## Entry Requirements
 
 ### General Entry Requirements
@@ -340,46 +326,8 @@ Applications from candidates with a 2.2 may be considered in exceptional circums
 
 Non-native English speakers must submit evidence of competency in the English language as per DCU entry requirements.
 
-## How to Apply
-
-### Make an Application
-
-**To apply for this programme:**
-
-All Applicants must apply through DCU's Student Application Portal which is available [here](https://dcuie2.elluciancrmrecruit.com/Apply) . Here's a quick [step by step guide](\sites\default\files\inline-files\How%20to%20Apply_59.pdf) if you need help with your application.
-
-- Provide certified **Academic Transcripts** for each and every year of study, with English translation if applicable.
-- If applicable, provide evidence of **competence in the English language** as per DCU entry requirements. Please see link [http://www.dcu.ie/registry/english.shtml](http://www.dcu.ie/registry/english.shtml)
-
-**Application Deadlines**
-
-Applications will be accepted **from 29th April 2026** on a rolling basis until the programme is full or until the following dates:
-
-- Closing date for non EU applicants is **01st July 2026** .
-- Closing date for EU applicants is **31st July 2026.**
-
-Note applicants who require a study visa for the purposes of studying at DCU are advised to apply as early as possible. All entry requirements should be met before the commencement of the programme.
-
-**Application Queries**
-
-For EU applicant queries, please visit [https://www.dcu.ie/registry/eu-postgraduate-taught-admissions](https://www.dcu.ie/registry/eu-postgraduate-taught-admissions) or email [postgraduateadmissions@dcu.ie](mailto:postgraduateadmissions@dcu.ie)
-
-For non EU applicant queries, please visit [https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate](https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate) or email [internationaladmissions@dcu.ie](mailto:internationaladmissions@dcu.ie)
-
-**Commencement of Programme**
-
-The programme commences in September 2026.
-
-## Fees &amp; Charges
-
-### Fees Description
-
-All programme fees are per annum and subject to an annual increase.
-
-### EU Status
-
-€11,900
-
-### Non EU fee
-
-€23,000
+## Official sources
+- [DCU MSc Business Analytics and AI](https://business.dcu.ie/course/msc-in-business-analytics/)
+- [DCU 2027/28 postgraduate fees](https://www.dcu.ie/fees/postgraduate-fees-2027-28)
+- [DCU 2027 postgraduate prospectus](https://media.dcu.ie/media/DCU-PG-Prospectus-2027/41/)
+- [DCU Business School course catalogue](https://modspec.dcu.ie/)

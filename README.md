@@ -1,134 +1,104 @@
-# UniInfo 🎓
+# UniInfo
 
-A RAG-powered assistant for exploring postgraduate program admission requirements — ask questions in plain English and get answers grounded in and cited to the university's own admissions pages.
+UniInfo is a source-grounded assistant for exploring postgraduate programs at Irish universities. It retrieves information for the selected program and answers questions about published requirements, fees, modules, and other course details.
 
-**Live demo:** [uniinfo.streamlit.app](https://uniinfo.streamlit.app/)
-
-## Why this exists
-
-Admission requirements for Postgraduate programs are rarely laid out cleanly in one place — they're scattered across long admissions pages mixed in with unrelated content (fees, modules, campus info), and non-obvious hard requirements (like specific credit-hour or degree-equivalency rules) are easy to miss when reading through a page rather than being able to ask about it directly. UniInfo exists to make that information easy to find and easy to ask about — grounded in information extracted directly from the university's own pages, rather than relying on a manual read-through
+This rebuild uses a React frontend, a FastAPI backend, Pinecone for retrieval, and Gemini for answer generation.
 
 ## What it does
 
-- Select a university and program from the sidebar
-- Ask questions in natural language — requirements, deadlines, course structure, fees, whatever the source documents cover
-- Get an answer grounded strictly in the retrieved source material, with a citation back to the originating document
-- State your own profile in a question (e.g. *"I have a 6.5 IELTS score, does that meet the requirement?"*) and get an honest comparison — the assistant checks it against whatever is explicitly stated, and says so plainly when a requirement isn't a hard number or isn't specified at all, rather than guessing
+- Browse 22 postgraduate programs across Trinity College Dublin, University College Dublin, and Dublin City University.
+- Ask questions in natural language about one selected program.
+- Retrieve relevant text from curated Markdown course files indexed in Pinecone.
+- Filter every retrieval by both `university_id` and `program_id`.
+- Return answers with links to the official course sources used.
+- Compare a user's stated background with published criteria where the source supports a comparison, while asking them to verify important eligibility decisions with the university.
+- Keep recent chat context for the current selection and clear the conversation when the university or program changes.
 
-Each question is answered independently — the system is single-turn, with no conversation memory across questions. This keeps every answer grounded strictly in retrieval for that one question, rather than mixing in earlier turns as implicit context; a follow-up like "what about the deadline?" needs to restate what it's referring to rather than relying on the assistant to recall a previous question.
+UniInfo does not predict admission chances or guarantee eligibility. If indexed sources do not support an answer, it should say what is unknown rather than invent details.
 
+## Programs currently indexed
 
-## What it deliberately does not do
-
-It does not predict admission chances. Admission is competitive and depends on factors no public document states — applicant pool strength, personal statement quality, references. The system is prompted to compare stated facts, not render a verdict on whether someone will be admitted.
+- **Dublin City University:** MSc in Finance; MSc in Digital Marketing; MSc in Computing; MSc in Business Analytics and Artificial Intelligence; MSc in Accounting.
+- **Trinity College Dublin:** MSc in Marketing; MSc in International Management; MSc in Financial Risk Management; MSc in Finance; MSc in Economics; MSc Computer Science - Intelligent Systems; MSc Computer Science - Data Science; Master in Business Administration; LL.M. Laws.
+- **University College Dublin:** PhD in Economics; MSc in Finance; MSc in Digital Marketing; MSc in Computer Science; MSc in Computational Physics; MSc in Business Analytics; MSc in Accounting & Financial Management; MSc Advanced Artificial Intelligence.
 
 ## How it works
 
-Four-stage pipeline:
+```text
+React + Vite
+    │  GET /health, GET /api/programs, POST /api/chat
+    ▼
+FastAPI
+    ├── programs.json: program catalog and selected program details
+    ├── Pinecone: semantic retrieval filtered by university_id + program_id
+    └── Gemini: answer from retrieved excerpts, with configured model fallbacks
+             │
+             └── Returns answer, status, and official source links
+```
 
-1. **Extraction** (`extraction.py`) — parses admission pages (HTML) and program documents (PDF) via [Docling](https://github.com/docling-project/docling), which preserves table structure and strips page navigation/boilerplate more reliably than plain text extraction. Output is saved as Markdown per program.
-2. **Embedding** (`embedding.py`) — loads the Markdown, splits it into chunks (`RecursiveCharacterTextSplitter`), embeds with a HuggingFace sentence-transformer (`all-MiniLM-L6-v2`), and stores everything in a local ChromaDB vector store. Each chunk is tagged with `college` and `program` metadata for scoped retrieval.
-3. **Query** (`query.py`) — retrieval and answer generation, filtered to the selected university and program. Four retrieval strategies are available and user-selectable:
-   - **Vector search** — standard semantic similarity search
-   - **BM25** — keyword/lexical search, useful for exact terms (e.g. specific test names, course codes)
-   - **Hybrid search** — vector + BM25 combined via Reciprocal Rank Fusion
-   - **Multi-query** — the question is rewritten into several variants before retrieval, to catch relevant content phrased differently than the original question
-4. **App** (`app.py`) — a Streamlit interface: pick a university and program, pick a retrieval strategy, ask a question, get a cited answer.
+The Pinecone index uses its integrated embedding model on the `chunk_text` field. The app uses semantic similarity search; it does not currently use BM25 or hybrid retrieval.
 
+The browser holds the conversation during the current page session and sends up to the last six turns with each question. There are no user accounts or server-side saved chats. Changing the selected university or program resets the conversation.
 
 ## Tech stack
 
-- **Parsing**: Docling
-- **Orchestration**: LangChain
-- **Embeddings**: HuggingFace `sentence-transformers` (`all-MiniLM-L6-v2`)
-- **Vector store**: ChromaDB
-- **Keyword search**: `rank_bm25` (via LangChain's `BM25Retriever`)
-- **LLM**: Google Gemini
-- **UI**: Streamlit
-- **Tracing** (optional): LangSmith
+- **Frontend:** React, Vite, JavaScript, CSS
+- **Backend:** Python, FastAPI, Pydantic, Uvicorn
+- **Retrieval:** Pinecone integrated embeddings and metadata filters
+- **Answer generation:** Gemini through LangChain
+- **Optional tracing:** LangSmith
 
-## Project structure
+## Repository layout
 
-```
+```text
 UniInfo/
+├── backend/
+│   ├── chat.py              # retrieval context, Gemini prompt, model fallback
+│   ├── ingest.py            # preview and upload curated Markdown to Pinecone
+│   ├── main.py              # health, program-list, and chat API endpoints
+│   ├── pinecone_store.py    # Pinecone connection, filtered search, record updates
+│   ├── programs.json        # program catalog and metadata
+│   ├── requirements.txt
+│   └── .env.example
 ├── data/
-│   └── {University Name}/
-│       └── {Program Name}.md
-├── extraction.py       # parses raw sources into Markdown
-├── embedding.py        # chunks, embeds, and stores in ChromaDB
-├── query.py            # retrieval strategies + answer generation
-├── app.py              # Streamlit UI
-├── requirements.txt
-├── .gitignore
+│   └── <University>/
+│       └── <Program>.md     # curated program information
+├── frontend/
+│   ├── src/
+│   │   ├── api.js           # requests from the frontend to FastAPI
+│   │   ├── App.jsx          # page layout and chat state
+│   │   ├── components/      # selectors, messages, branding, status capsule
+│   │   └── styles.css
+│   ├── package.json
+│   └── .env.example
 └── README.md
 ```
 
-## Note on requirement comparison
+## Program catalog and source data
 
-An earlier version of this project planned a separate, rule-based comparison module — a lookup of numeric minimum requirements (CGPA, IELTS) per program, checked against a user's profile in code rather than through the LLM.
+`backend/programs.json` supplies the university and program choices shown in the UI. It also maps each program ID to its Markdown file and official source URL. The Markdown files under `data/` hold the curated information used to ground answers. The catalog records a last-verified date so source material can be reviewed later.
 
-Once real admissions data was collected, that assumption didn't hold: test scores (IELTS/TOEFL) are typically stated as explicit thresholds, but academic background requirements are usually expressed as a degree classification (e.g. "an upper second-class honours degree, 2.1, or equivalent") rather than a GPA cutoff — and there's no standardized conversion between international grading scales and this classification. A numeric lookup table would have been accurate for one field and empty or misleading for the rest.
+## Requirements
 
-Profile-comparison questions are instead handled entirely within the retrieval-and-generation pipeline: the prompt restricts the model to comparing only what's explicitly stated in retrieved source text, and instructs it to flag plainly when a requirement is qualitative, unspecified, or not a direct match — rather than infer a numeric equivalence the source material doesn't support.
+- Python 3.10 or later
+- Node.js and npm
+- A Pinecone index
+- A Google AI API key for Gemini
 
-## Setup
+## API endpoints
 
-```bash
-git clone https://github.com/BlitzKrieg1337/UniInfo.git
-cd UniInfo
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| `GET` | `/health` | Health check used by the frontend and hosting service |
+| `GET` | `/api/programs` | Lists available universities and programs |
+| `POST` | `/api/chat` | Retrieves program excerpts and generates an answer |
 
-python -m venv venv
-source venv/bin/activate      # Windows: venv\Scripts\activate
+## Evaluation and observability
 
-pip install -r requirements.txt
-```
+LangSmith tracing can be enabled with `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY`. The evaluation dataset and completed evaluation run are managed in LangSmith; the local evaluation runner is not part of this repository.
 
-Create a `.env` file in the project root:
+## Limitations
 
-```
-api_key=your_gemini_api_key
-langsmith_apikey=your_langsmith_key   # optional, enables tracing
-```
-
-To add a new source document:
-
-```bash
-python extraction.py
-# prompts for: source URL/path, file name, folder name (university)
-```
-
-Build (or rebuild) the vector store from everything in `data/`:
-
-```bash
-python embedding.py
-```
-
-Launch the app:
-
-```bash
-streamlit run app.py
-```
-
-## Currently covered
-
-**Trinity College Dublin**
-MSc Computer Science (Intelligent Systems) · MSc Computer Science (Data Science) · MSc in Economics · MSc in Finance · MSc in Financial Risk Management · MSc in International Management · MSc in Marketing · Master in Business Administration · LL.M. Laws
-
-**University College Dublin**
-MSc Advanced Artificial Intelligence · MSc in Computer Science · MSc in Computational Physics · MSc in Business Analytics · MSc in Accounting & Financial Management · MSc in Finance · MSc in Digital Marketing · PhD in Economics
-
-**Dublin City University**
-MSc in Computing · MSc in Business Analytics and Artificial Intelligence · MSc in Accounting · MSc in Finance · MSc in Digital Marketing
-
-22 programs across 3 Irish universities, spanning Computing, Business, Finance, and Law. Adding a new program is a two-command process (`extraction.py` then `embedding.py`), so both the university and program list are expected to grow.
-
-
-## Roadmap
-
-- Retrieval strategy evaluation — a small test question set to measure which of the four strategies performs best, and set that as the default
-- A few additional programs/universities
-- Deployment (Streamlit Community Cloud)
-
-## Disclaimer
-
-Information is sourced from official university pages at the time of extraction and may become outdated. Always confirm final details with the university's official admissions office before making application decisions.
+- The assistant can only answer from the current indexed source content; details absent from those sources remain unknown.
+- University pages and course terms can change. Verify fees, deadlines, eligibility, and other important details with the university before applying.
+- The project does not include authentication, user accounts, or persistent chat history.

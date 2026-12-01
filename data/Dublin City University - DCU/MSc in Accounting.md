@@ -1,16 +1,28 @@
+# MSc in Accounting
+
+University: Dublin City University
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+DCU's MSc in Accounting (DC501) is a one-year full-time programme designed for accounting graduates. It develops professional accounting, taxation, financial reporting, analytical, communication, and ethical decision-making skills. The course page describes exemptions from Chartered Accountants Ireland CAP2 (subject to conditions) and Part 1 of the AITI Chartered Tax Advisor programme. Verify exemptions with the professional bodies before relying on them.
+
+## Fees (2027/28)
+DCU's 2027/28 fee schedule lists EU €12,200 and non-EU €23,500, while DCU's 2027 postgraduate prospectus lists non-EU €21,500. The official sources conflict; confirm the non-EU amount with DCU before relying on it. Fees are subject to annual increase.
+
+## Entry
+Normally a 2.1 honours degree in Accounting or a business degree with substantial accounting specialism and full CAI CAP1 exemptions, or a relevant Professional Diploma with CAP1 exemptions. Some 2.2/pass applicants may be considered based on availability and strong core accounting results. Applicants must provide evidence of CAI exemption.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 ### MSc in Accounting
 
 DC501 | Postgraduate Full Time
 
 **DURATION** 12 months
-
-**EU FEES** €11,900
-
-**NON EU FEES** €23,000
-
-**START DATE** September 2026
-
-**APPLICATION** Accepting Applications
 
 [APPLY NOW](https://dcuie2.elluciancrmrecruit.com/Apply)
 
@@ -49,47 +61,6 @@ A number of prizes are awarded to students on the MSc in Accounting:
 
 - EY, one of leading global professional services firms, sponsors prizes for (i) Top academic performance and (ii) Best research perfolio
 - The Irish Tax Institute, the leading representative and educational body for Ireland's Chartered Tax Advisers, sponsors a prize for the best performance in taxation modules
-
-
-## STUDENT TESTIMONIAL
-
-*"DCU provided me with focused and practical experience, which I found invaluable when I started my career. That practical experience and staff knowledge meant that my education was both relevant and constructive. I gained a real sense of accomplishment and camaraderie that made my time at DCU really enjoyable".*
-
-Gareth, Senior Tax Executive, KPMG (AF Graduate 2000)
-
-## Our Achievements
-
-<!-- image -->
-
-### Ranked 2nd in Ireland
-
-(Top 60 Accounting programmes in Western Europe).
-
-<!-- image -->
-
-### top 95 Business Schools in Europe
-
-DCU Business School is ranked in the top 95 Business Schools in Europe in the 2022 Financial Times Ranking, one of only three Irish Business Schools to achieve this ranking. The Financial Times Ranking for Business Schools is one of the most highly acknowledged and widely cited authorities on the quality and performance of institutions globally.
-
-
-
-## Our staff
-
-MSc in Accounting
-
-<!-- image -->
-
-### Dr. Vincent Tawiah
-
-Assistant Professor Accounting
-
-**Department** Financial and Operational Performance Group
-
-**Telephone** [01 700 5680](tel:01 700 5680)
-
-**Email** [vincent.tawiah@dcu.ie](mailto:vincent.tawiah@dcu.ie)
-
-[View profile](https://business.dcu.ie/?post_type=staff&p=7569)
 
 ## Career Prospects
 
@@ -174,9 +145,6 @@ DCU Business School is accredited by AACSB which has an established internationa
 
 [**View current course structure →**](https://modspec.dcu.ie/registry/module_contents.php?function=4&programme=MBS)
 
-
-## Fees &amp; Requirements
-
 ## Entry Requirements
 
 ### General Entry Requirements
@@ -197,49 +165,8 @@ OR
 
 International candidates who are non-native speakers of English must satisfy the University of their competency in the English language. More information about English language requirements for DCU Business School can be found [here](https://www.charteredaccountants.ie/Prospective-Students/Apply-and-Join/check-your-exemptions) .
 
-## How to Apply
-
-### Make an Application
-
-All applicants should apply through [here](https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply) [.](https://www.dcu.ie/courses/postgraduate/business-school/msc-accounting)
-
-Here's a [quick step by step guide](\sites\default\files\inline-files\How%20to%20Apply_38.pdf) if you need help with your application.
-
-• Provide Academic Transcripts for each and every year of study with English translation, if applicable.
-
-• Exemption from CAP1 examinations of Chartered Accountants Ireland
-
-• If applicable, provide evidence of competence in the English language as per DCU entry requirements. Please see link [http://www.dcu.ie/registry/english.shtml](http://www.dcu.ie/registry/english.shtml) .
-
-**Application Deadlines**
-
-Applications will be accepted on a rolling basis until the programme is full or until:
-
-- Closing date for EU applicants is 15th August 2026
-- Closing date for Non EU applicants is 1st July 2026
-
-Note applicants who require a study visa for the purposes of studying at DCU, are advised to apply as early as possible.
-
-**Application Queries**
-
-For EU applicant queries, please visit [https://www.dcu.ie/registry/eu-postgraduate-taught-admissions](https://www.dcu.ie/registry/eu-postgraduate-taught-admissions) or email [postgraduateadmissions@dcu.ie](mailto:postgraduateadmissions@dcu.ie)
-
-For non EU applicant queries, please visit [https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate](https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate) or email [internationaladmissions@dcu.ie](mailto:internationaladmissions@dcu.ie)
-
-**Commencement of Programme**
-
-The programme commences in September 2026.
-
-## Fees &amp; Charges
-
-### Fees Description
-
-All programme fees are per annum and subject to an annual increase.
-
-### EU Status
-
-€11,900
-
-### Non EU fee
-
-€23,000
+## Official sources
+- [DCU MSc Accounting](https://business.dcu.ie/course/msc-in-accounting/)
+- [DCU 2027/28 postgraduate fees](https://www.dcu.ie/fees/postgraduate-fees-2027-28)
+- [DCU 2027 postgraduate prospectus](https://media.dcu.ie/media/DCU-PG-Prospectus-2027/41/)
+- [Chartered Accountants Ireland exemptions](https://www.charteredaccountants.ie/Prospective-Students/Apply-and-Join/check-your-exemptions)

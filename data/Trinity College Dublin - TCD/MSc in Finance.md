@@ -1,3 +1,22 @@
+# MSc in Finance
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's MSc in Finance is a one-year, 90-credit graduate programme with 60 taught credits and a 30-credit dissertation. The curriculum provides advanced finance study and quantitative methods. Module selections are published by Trinity Business School and can vary by academic year; consult the current module timetable before relying on a specific elective.
+
+## Fees (2027/28)
+EU €19,600; non-EU €27,300 for year one. Trinity student levies and charges may be additional; fees can change.
+
+## Entry
+The course page specifies a minimum 2.1 honours degree and two references. English-language evidence is required where applicable (Band B on the course listing). Check the current admissions page for any additional quantitative preparation criteria, documents, and deadlines.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Finance (M.Sc.)
 
@@ -14,8 +33,6 @@ Toggle menu
 [Overview](#course-overview) [Course Details](#course-details) [Fees](#course-fees) [Admissions Requirements](#admissions-requirements) [Register your Interest](#register-interest) [Apply](#apply)
 
 ## Overview
-
-### Due to a high volume of applications, the course closing deadline has been brought forward.
 
 ## Course Overview
 
@@ -52,32 +69,6 @@ This M.Sc. course is 90 credits delivered over one academic year. The taught com
 
 This programme is designed to help students develop the skills they need to excel in their chosen career within finance. Highly interactive lessons will provoke discussion and provide opportunities to develop presentation skills, deal with real-life case studies and work in group assignments.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-120 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Louise Gorman
-
-#### Closing Date
-
-20 May 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants are required to posses a minimum 2.1 Honours degree or international equivalent. They should also have two academic referees (applicants with work experience can instead provide one academic and one professional referee).
@@ -85,55 +76,6 @@ Applicants are required to posses a minimum 2.1 Honours degree or international 
 ### **English Language Requirements**
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band B (Standard Entry)** English language requirements. For more details of qualifications that meet Band B, see the English Language Requirements page [here](https://www.tcd.ie/study/english-language-requirements/) .
-
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Finance (M.Sc.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-FINA-1F09&code2=0017) [*20/MAY/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-FINA-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8963204
-
-### Email
-
-[business.masters@tcd.ie](mailto:business.masters@tcd.ie)
-
-### Website
-
-[www.tcd.ie/business/programmes/masters-programmes/msc-in-finance](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-finance/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-<!-- image -->
-
-This course provided me with knowledge and necessary technical skills required to start my career in Investment Banking and subsequently Private Equity. I obtained a valuable network of alumni, students and professors that I am in touch with on a daily basis.
-
-Stefan Mijalcic
-
-Graduate
-
-Related Courses
-
-[Accounting and Analytics (M.Sc./P.Grad.Dip.)](\courses\postgraduate\courses\accounting-and-analytics-mscpgraddip)
-
-[Financial Risk Management (M.Sc.)](\courses\postgraduate\courses\financial-risk-management-msc)
-
-[Leading and Implementing Sustainable Finance (P.Grad. Cert.)](\courses\postgraduate\courses\leading-and-implementing-sustainable-finance-pgrad-cert)
-
-[Operations and Supply Chain Management (M.Sc.)](\courses\postgraduate\courses\operations-and-supply-chain-management-msc)
-
 
 ## MSc Finance Curriculum
 
@@ -156,7 +98,7 @@ Taught modules normally take place across Michaelmas and Hilary terms, with the 
 | **Core**      | - [Corporate Finance](#CP) - [Credit and Fixed Income Instruments](#CFIA) - [Financial Econometrics](#FE) - [Financial Statement Analysis](#FSA) - [Investment Theory](#IT) | - [Quantitative Methods, Coding &amp; AI in Finance](#QMCAF)                                                                                                                                                                                                                                                                                                                                                                                                                                 | - [Dissertation](#D)   *This project allows students to showcase the knowledge they have gained and enhance their career potential by specialising in a particular area* |
 | **Electives** |                                                                                                                                                                             | - [Business Ethics](#BE) - [Advanced Data Analysis](#ADA) - [Alternative Investments](#AI) - [Energy Finance and Trading](#EFT) - [Financial Markets and Institutions](#FMI) - [Fintech in Banking, Insurance &amp; Asset Management](#FBIAM) - [International Finance](#IF) - [Private Equity &amp; Venture Capital](#PE) - [Sustainable Finance and Investment Management](#SF) - [Trading Psychology and Behavioural Analysis](#TPBA) - [Derivatives](#TMD) - [Treasury Management](#TMD) |                                                                                                                                                                            |
 
-*Note: Modules offered each academic year are subject to change. The modules listed above and below are the modules and timetable for 2026/27.*
+Detailed module descriptions below reflect Trinity's 2026/27 published timetable. Module offerings may change for 2027/28; consult the current course page.
 
 ## Module Descriptions
 
@@ -465,3 +407,8 @@ Undertake an independent research project that allows you to specialise in a con
 - **Communicate findings effectively:** Present complex research clearly to academic and broader audiences through a dissertation and executive summary.
 
 [ [Back to Top](#BBT) ]
+
+## Official sources
+- [Trinity MSc Finance course](https://www.tcd.ie/courses/postgraduate/courses/finance-msc/)
+- [Trinity Finance modules](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-finance/timetables-and-modules/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

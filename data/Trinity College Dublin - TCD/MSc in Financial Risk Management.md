@@ -1,3 +1,24 @@
+# MSc in Financial Risk Management
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's MSc Financial Risk Management is a 12-month, full-time programme beginning in September. It carries 90 ECTS: 60 taught credits and a 30-ECTS dissertation. Core study includes Credit Risk, Market Risk Measurement & Modelling, Operational Risk, Applications in Risk Management, Corporate Finance, and Financial Econometrics.
+
+Current elective options include Advanced Data Analysis, Energy Finance and Trading, FinTech in Banking/Insurance/Asset Management, Sustainable Finance, Derivatives, Treasury Management, and behavioural trading. The programme is GARP-recognised; electives and recognition status should be rechecked for the current intake.
+
+## Fees (2027/28)
+EU €19,600; non-EU €27,300 for year one, plus any applicable student levies and charges.
+
+## Entry
+A strong quantitative background is expected; relevant degrees may include finance, business, economics, engineering, mathematics, and natural sciences. Check the current admissions page for minimum degree and English requirements.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 ## Financial Risk Management (M.Sc.)
 
@@ -49,32 +70,6 @@ This course is worth 90 credits and is delivered over one academic year. The tau
 
 M.Sc. in Financial Risk Management student Tingyu Song sat down with us to talk about her time as a student, and life as a graduate.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-50 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Supriya Kapoor
-
-#### Closing Date
-
-31 July 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applicants are required to posses a minimum 2.1 Honours degree or international equivalent. They should also have two academic referees (applicants with work experience can instead provide one academic and one professional referee).
@@ -82,45 +77,6 @@ Applicants are required to posses a minimum 2.1 Honours degree or international 
 ### **English Language Requirements**
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band B (Standard Entry)** English language requirements. For more details of qualifications that meet Band B, see the English Language Requirements page [here.](https://www.tcd.ie/study/english-language-requirements/)
-
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Financial Risk Management (M.Sc.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-FRMA-1F09&code2=0017) [*31/JUL/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTBU-FRMA-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8963204
-
-### Email
-
-[business.masters@tcd.ie](mailto:business.masters@tcd.ie)
-
-### Website
-
-[www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-<!-- image -->
-
-The curriculum helped me build a solid foundation in quantitative risk modelling, regulatory frameworks, and enterprise risk management, all of which I apply regularly in my current role. More than anything, it gave me the confidence and credibility to transition into a senior role in consulting.
-
-Manuhaar Dhamija
-
-Graduate
-
 
 ## MSc Financial Risk Management Curriculum
 
@@ -143,7 +99,7 @@ Taught modules normally take place across Michaelmas and Hilary terms, with the 
 | **Core**      | - [Credit Risk](#CR) - [Market Risk Measurement &amp; Modelling](#MRMM) - [Operational Risk](#OR) - [Applications in Risk Management](#ARM) - [Corporate Finance](#CF) - [Financial Econometrics](#FE) |                                                                                                                                                                                                                                                                                                                                                                                                                          | - [Dissertation](#D)          |
 | **Electives** |                                                                                                                                                                                                        | - [Advanced Data Analysis](#ADA) - [Energy Finance and Trading](#EFT) - [Financial Markets and Institutions](#FMI) - [FinTech in Banking, Insurance &amp; Asset Management](#FBIAM) - [Managing Financial Risks in Startups &amp; Scale-ups](#MFRSS) - [Sustainable Finance &amp; Investment Management](#SF) - [Trading Psychology and Behavioural Analysis](#TPBA) - [Derivatives](#TMD) - [Treasury Management](#TMD) |                                  |
 
-*Note: Modules offered each academic year are subject to change. The modules listed above and below are the modules and timetables for 2026/27.*
+Detailed module descriptions below reflect Trinity's 2026/27 published timetable. Module offerings may change for 2027/28; consult the current course page.
 
 ## Module Descriptions
 
@@ -196,23 +152,6 @@ Protect enterprise value by building operational-risk systems that work in pract
 - **Use loss-event data:** Draw insight from internal and external operational-loss information.
 - **Quantify capital requirements:** Apply approaches for measuring regulatory and economic capital.
 - **Stress-test exposures:** Compare scenario analysis and stress-testing methods,outputs and limitations.
-
-[ [Back to Top](#BBT) ]
-
-### **Applications in Risk Management (5 ECTS)**
-
-Experience risk management beyond the classroom through guest lectures, company visits and live projects. Explore emerging challenges such as ESG, cybersecurity and financial crime with leading researchers, visiting academics and industry practitioners. This experience-led module connects frontier research with current organisational practice and develops the judgement needed to navigate complex financial systems.
-
-**How this fits your MSc journey:** Integrate learning from across the MSc with real-world risk challenges while strengthening professional confidence, collaboration and industry awareness.
-
-**Learning outcomes:**
-
-- **Analyse emerging risks:** Evaluate ESG, cybersecurity and financial-crime threats in real organisational contexts.
-- **Reflect on expert insight:** Use practitioner and academic perspectives to deepen understanding of current risk practice.
-- **Connect theory with practice:** Apply core risk-management knowledge to company visits, cases and live projects.
-- **Collaborate on risk challenges:** Work effectively in teams to investigate complex problems and develop recommendations.
-- **Communicate professionally:** Present clear findings through reflective writing and group project outputs.
-- **Engage with the risk community:** Interact with industry experts and researchers with curiosity, preparation and professional judgement.
 
 [ [Back to Top](#BBT) ]
 
@@ -406,3 +345,8 @@ Undertake an independent research project focused on a contemporary issue in fin
 - **Analyse evidence rigorously:** Interpret findings and develop conclusions that follow logically from the analysis.
 
 [ [Back to Top](#BBT) ]
+
+## Official sources
+- [Trinity MSc Financial Risk Management overview](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management/programme-overview/)
+- [Financial Risk Management modules](https://www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management/timetables-and-modules/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

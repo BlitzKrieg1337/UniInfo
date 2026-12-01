@@ -1,3 +1,22 @@
+# LL.M. Laws
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's LL.M. is a one-year, full-time postgraduate law programme (NFQ level 9). The general LLM structure uses six taught modules and a dissertation. Students select modules from specialist areas; the current programme page describes choices across public/international law, business and human rights, competition, intellectual property, and other areas. Module offerings change annually.
+
+## Fees (2027/28)
+EU €11,940; non-EU €23,210 for year one. Student levies and charges may be additional.
+
+## Entry
+The programme is designed for law graduates and graduates in law-based interdisciplinary fields. English-language requirements are Band B on the course listing. Check the current application page for degree classification, documents, and deadlines; the programme may close when full.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 ## Laws (LL.M.)
 
@@ -49,32 +68,6 @@ During their studies, students can choose from an array of modules designed to d
 
 Overview of the School of Law at Trinity College Dublin and its Law (LL.M.) programmes.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-55 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Dr. Desmond Ryan
-
-#### Closing Date
-
-31 May 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Applications are invited from well-qualified graduates who hold a very good Honours Bachelor degree in law or in a law-based interdisciplinary programme. Applications may also be considered from exceptional graduates in disciplines relevant to the LL.M degree they are applying for where: a substantial component of their undergraduate degree(s) is in Law; or applicants have significant professional experience in Law.
@@ -89,47 +82,9 @@ This programme is academically rigorous and requires students to have a high lev
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band B (Standard Entry)** English language requirements. For more details of qualifications that meet Band B, see the English Language Requirements page [here](http://www.tcd.ie/study/english-language-requirements/) .
 
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Laws (LL.M.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTLW-LAWS-1F09&code2=0017) [*07/JUN/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTLW-LAWS-1F09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8968449
-
-### Email
-
-[law.postgraduate@tcd.ie](mailto:law.postgraduate@tcd.ie)
-
-### Website
-
-[https://www.tcd.ie/law/programmes/postgraduate/taught/llm/index.php](https://www.tcd.ie/law/programmes/postgraduate/taught/llm/index.php)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-<!-- image -->
-
-As a legal professional from a civil law jurisdiction, studying at Trinity has been one of the most valuable steps in my career. The course broadened my understanding of common law principles and significantly deepened my expertise in EU law. One of the highlights of the programme was meeting students from all over the world. I was able to learn about different legal systems and hear how my classmates were planning to apply their newly gained knowledge when they returned to their own jurisdictions.
-
-Ariunzul Ganbold
-
-Student
-
 # LL.M. Programme Modules
 
-The table below lists the LL.M modules available in academic year 2025/2026.
+Historical module detail: the list below reflects the 2025/26 course page. Trinity may change offerings each year; the current course summary appears above.
 Please read the "Guide to module availability'" below for information about availability and selection of modules for each LL.M programme.
 *The School of Law reserves the right to vary the following list and, in particular, the right to withdraw and add modules.
 
@@ -192,3 +147,8 @@ Guide to module availability:
 - M - Mandatory
 - N - Not available on this programme
 - R - Restricted. Highly subscribed module. Places can only be provided to students on related LL.M degree/s are accommodated
+
+## Official sources
+- [Trinity LL.M. course](https://www.tcd.ie/courses/postgraduate/courses/laws-llm/)
+- [LL.M. programme modules](https://www.tcd.ie/law/programmes/postgraduate/taught-programmes/llm-programme-modules/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

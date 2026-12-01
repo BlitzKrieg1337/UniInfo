@@ -1,3 +1,24 @@
+# MSc in Economics
+
+University: Trinity College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+Trinity's MSc in Economics is available full time over one year or part time over two years. Students follow a general economics or International Development strand, with intensive mathematics/statistics preparation, research methods, taught modules, and a dissertation.
+
+Published modules include Econometrics I and II, Introduction to Macroeconomics, Introduction to Microeconomics, Research Methods for Economic Policy Analysis, and a 25-ECTS dissertation. The International Development strand adds required study such as Game Theory, Impact Evaluation, and Topics in Development Economics; other modules vary by year.
+
+## Fees (2027/28)
+EU €12,280; non-EU €19,680 for year one, plus any applicable levies and charges.
+
+## Entry and application
+Applicants normally need an upper-second-class degree with a substantial quantitative component. The 2027 admissions page lists a deadline of 31 July 2027 and requests transcripts, degree certificate, two references, CV, personal statement, and English evidence where needed. Deadlines may change or close early.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Economics (M.Sc. / P.Grad.Dip.)
 
@@ -49,32 +70,6 @@ In addition to mandatory Econometrics modules, students on the International Dev
 
 An overview of the key points of the postgraduate programme in Economics at Trinity College Dublin, including module content, structure and admissions criteria.
 
-## Course Details
-
-#### Awards
-
-NFQ Level 9
-
-#### Number of Places
-
-25 Places
-
-#### Next Intake
-
-September 2026
-
-#### Course Director
-
-Dr. Maylis Avaro
-
-#### Closing Date
-
-31 July 2026
-
-students working in library/&gt;
-
-<!-- image -->
-
 ## Admission Requirements
 
 Candidates should normally hold at least an upper second-class Honours degree that has a significant quantitative component, most commonly Single or Joint Honours degrees in Economics.
@@ -83,53 +78,8 @@ Candidates should normally hold at least an upper second-class Honours degree th
 
 All applicants to Trinity are required to provide official evidence of proficiency in the English language. Applicants to this course are required to meet **Band B (Standard Entry)** English language requirements. For more details of qualifications that meet Band B, see the English Language Requirements page [here.](http://www.tcd.ie/study/english-language-requirements/)
 
-## Course Fees
-
-For a full list of postgraduate fees, [click here](https://www.tcd.ie/courses/postgraduate/fees/) .
-
-## Apply
-
-To apply, click on the relevant Apply Link below
-
-- [Economics - International Development (M.Sc. / P.Grad.Dip.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECID-1F09&code2=0017) [*22/AUG/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECID-1F09&code2=0017)
-- [Economics - International Development (M.Sc. / P.Grad.Dip.) - Part-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECID-1P09&code2=0017) [*22/AUG/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECID-1P09&code2=0017)
-- [Economics (M.Sc. / P.Grad.Dip.) - Full-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECON-1F09&code2=0017) [*22/AUG/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECON-1F09&code2=0017)
-- [Economics (M.Sc. / P.Grad.Dip.) - Part-Time](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECON-1P09&code2=0017) [*22/AUG/2026*](https://my.tcd.ie/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=DPTSP-ECON-1P09&code2=0017)
-
-## Get in Touch
-
-### Telephone Number
-
-+353 (0)1 8961325
-
-### Email
-
-[economics@tcd.ie](mailto:economics@tcd.ie)
-
-### Website
-
-[https://www.tcd.ie/economics/programmes/postgraduate/](https://www.tcd.ie/economics/programmes/postgraduate/)
-
-## Register Your Interest
-
-Register your interest in studying at Ireland's leading university, Trinity College Dublin, the University of Dublin.
-
-[Register Your Interest](https://www.tcd.ie/study/postgraduate/courses-register/#registeryourinterest)
-
-<!-- image -->
-
-I have thoroughly enjoyed my experience at Trinity. My program has taught me a lot, I've made great friends, and have had an amazing time living in and exploring Dublin. I have no regrets about doing my postgraduate at Trinity and would 100% recommend it to anyone who was interested.
-
-Nishi Mehta
-
-Graduate
-
-Related Courses
-
-[Comparative Social Change (M.Sc.)](\courses\postgraduate\courses\comparative-social-change-msc)
-
-[Economic Policy (M.Sc.)](\courses\postgraduate\courses\economic-policy-msc)
-
-[International Politics (M.Sc. / P.Grad.Dip.)](\courses\postgraduate\courses\international-politics-msc--pgraddip)
-
-[Philosophy](\courses\postgraduate\courses\philosophy)
+## Official sources
+- [Trinity MSc Economics course](https://www.tcd.ie/courses/postgraduate/courses/economics-msc--pgraddip/)
+- [Economics admissions requirements](https://www.tcd.ie/economics/programmes/postgraduate/msc-in-economics/admissions-requirements/)
+- [Economics module outlines](https://www.tcd.ie/economics/current-students/postgraduate-module-outlines/)
+- [Trinity postgraduate fees](https://www.tcd.ie/courses/postgraduate/fees/)

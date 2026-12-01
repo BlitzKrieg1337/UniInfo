@@ -1,9 +1,26 @@
+# MSc in Computer Science
+
+University: University College Dublin
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme
+UCD Computer Science is a graduate research MSc, not a conventional taught master's. T102 is full time over two years, on campus, with a September start; T136 is part time over four years, with a January start. Research topic, supervision, and current applicant eligibility should be confirmed with the School before applying.
+
+## Fees
+The catalogue lists T102 at EU €8,020 and non-EU €15,440 per year; T136 at EU €5,360 and non-EU €10,300 per year. Fees are subject to change and may depend on registration status.
+
+## Entry and application
+This is a research-degree route. Applicants should contact UCD Computer Science with a research interest and CV to confirm supervisor availability, entry requirements, and whether the route is open to their applicant category. The catalogue has previously marked the full-time route unavailable to non-EU applicants; verify current status.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
 
 # Computer Science
 
 MSc (NFQ Level 9)
-
-Print
 
 This course is available through the following application route(s)
 
@@ -49,40 +66,6 @@ Curricular information is subject to change.
 
 ## About This Course
 
-Open All Close All
-
-### Fees, Funding and Scholarships
-
-MSc Computer Science (T102) Full Time
-EU fee per year - € 8020
-nonEU fee per year - € 15440
-EU fee per year - € 8020
-nonEU fee per year - € 15440
-
-MSc Computer Science (T136) Part Time
-EU fee per year - € 5360
-nonEU fee per year - € 10300
-EU fee per year - € 5360
-nonEU fee per year - € 10300 ****Fees are subject to change*
-
-### Who Should Apply?
-
-Full Time option suitable for:
-
-Domestic(EEA) applicants: **Yes** International (Non EU) applicants: **No**
-
-[Print this page](#)
-
-## How to Apply
-
-**General application route(s) for Irish/UK/EU applicants* for International (non-EU) applicants* to** ***Computer Science*** **:**
-
-| ROWCLASS                                         | Apply to                                                                                                                                                                                                   |
-|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| showAudience-audienceEU showAudience-audienceInt | **T102**  Computer Science  *Master of Science*  **Full-Time**  Commencing September 2026  Graduate Research  Not available to International applicants [Apply](https://crm.ucd.ie/apply/s/?ptat_id=38282) |
-
-** you can change options at the* [*top of the page*](#)
-
-## Further Information
-
-[Contact Us](https://crm.ucd.ie/apply/s/) [Events](https://crm.ucd.ie/apply/s/?redirection=event)
+## Official sources
+- [UCD Computer Science T102/T136 catalogue](https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?MAJR=T102&p_tag=COURSE)
+- [UCD School of Computer Science](https://www.ucd.ie/cs/)

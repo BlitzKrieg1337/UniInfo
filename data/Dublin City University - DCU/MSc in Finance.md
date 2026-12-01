@@ -1,16 +1,34 @@
+# MSc in Finance
+
+University: Dublin City University
+Academic year checked: 2027/28 where the university has published information.
+Last checked: 29 November 2026.
+Information is summarized from official university pages; modules, fees, and admissions rules can change.
+
+## Programme and syllabus
+DCU Business School's MSc in Finance (DC511) is a 12-month full-time programme, with September and January intakes listed. It develops financial and quantitative analysis through taught modules, workshops, guest lectures, and a dissertation.
+
+### Published module structure
+Semester 1 covers Economics for Finance, Quantitative Methods and Econometrics, Corporate Finance and Valuation, Financial Markets and Derivatives, and Financial Statement Analysis and Ethics. Semester 2 covers Asset Pricing, Fixed Income Securities, Financial Risk Management, and Portfolio Theory, plus one elective. The listed electives are Financial Econometrics, Financial Technology & Innovation, and Sustainable Finance. Students also complete a dissertation.
+
+### Applied learning
+The programme describes practical work with Python and financial data platforms including Bloomberg, Refinitiv Eikon, FAME, and MarketLine, plus finance simulations and case studies. Students may participate in external finance competitions. Module availability and tools may change by intake; confirm the current module catalogue.
+
+## Fees (2027/28)
+DCU's 2027/28 fee schedule lists EU €12,200 and non-EU €23,500, while the 2027 postgraduate prospectus lists non-EU €21,500. The official sources conflict; confirm the non-EU amount with DCU before relying on it. Fees are subject to annual increase. Eligible non-EU applicants may be considered for the Business School international scholarship.
+
+## Entry and intake
+The course page lists September and January intakes. Confirm current academic and English-language requirements, closing dates, and the status of each intake on the application page.
+
+## Detailed programme content retained from the official course page
+
+The material below preserves the fuller course description, learning outcomes, module explanations, project formats, and career information captured from the university's programme pages. The university may revise module availability and admissions details by intake; use the linked current course page for confirmation. The current fee summary above replaces older fee statements from the source capture.
+
 ### MSc in Finance
 
 DC511 | Postgraduate Full Time
 
 **DURATION** 12 Months
-
-**EU FEES** €11,900
-
-**NON EU FEES** €23,000
-
-**START DATE** September 2026 &amp; January 2027
-
-**APPLICATION** Open for Applications for September Intake
 
 [APPLY NOW](https://dcuie2.elluciancrmrecruit.com/Apply/)
 
@@ -81,76 +99,6 @@ Screenshot 2023 08 30 182642 e1693489749751
 ## Get Additional Content
 
 Learn more about this and other postgraduate programmes by filling out the form below:
-
-## UPCOMING EVENT
-
-Let's Lead Webinar Image Aug 21st
-
-<!-- image -->
-
-Aug 21
-
-1:00 pm - 2:00 pm
-
-[Webinar: From Capable to Visible: Building Women's Leadership Influence at Every Career Stage with Dr. Melrona Kirrane](https://business.dcu.ie/event/from-capable-to-visible-webinar/)
-
-Irish Times
-
-<!-- image -->
-
-Sep 16
-
-9:30 am - 2:00 pm
-
-[Higher Options](https://business.dcu.ie/event/higher-options-2/)
-
-DCU Collins Ave 2025 Polaris
-
-<!-- image -->
-
-Nov 13
-
-10:00 am - 2:00 pm
-
-[Undergraduate Open Day - November 2026](https://business.dcu.ie/event/undergraduate-open-day-november-2026/)
-
-DCU Collins Ave 2025 Polaris
-
-<!-- image -->
-
-Nov 26
-
-5:30 pm - 7:00 pm
-
-[Postgraduate Open Day - November](https://business.dcu.ie/event/postgraduate-open-day-november/)
-
-Business School Student Set Up Photography 15th March 2026 1297
-
-<!-- image -->
-
-Jan 14
-
-12:00 am - 12:00 am
-
-[CAO Information Evening](https://business.dcu.ie/event/cao-information-evening/)
-
-## Our staff
-
-MSc in Finance
-
-<!-- image -->
-
-### Claire Kearney
-
-Lecturer in Finance
-
-**Department** Financial and Operational Performance Group
-
-**Telephone** [01 700 5233](tel:01 700 5233)
-
-**Email** [claire.kearney@dcu.ie](mailto:claire.kearney@dcu.ie)
-
-[View profile](https://business.dcu.ie/?post_type=staff&p=495)
 
 ## Career Prospects
 
@@ -251,190 +199,6 @@ The key aims of the overall program are to:
 - Help you to understand the functioning of capital markets and financial choices made by firms by exploring the latest thinking in financial economics, with special emphasis on portfolio theory, asset pricing, corporate finance;
 - Develop your mastery of techniques and methods of analysis useful to solve financial problems, with special emphasis on the challenges faced in the current economy. Ultimately, the objective is to prepare you to become effective decision-makers in the financial industry, equipping you for high-level rewarding careers across the spectrum of the financial sector.
 
-## INSIGHTS
-
-Andre Martinez
-
-<!-- image -->
-
-#### And so, a new adventure begins... | DCU Blog by André Martínez
-
-10 March 2026
-
-[Read More](https://business.dcu.ie/and-so-a-new-adventure-begins-dcu-blog-by-andre-martinez/)
-
-Practicum Applied Project Launch for Business School 3th Feb. 2026 33
-
-<!-- image -->
-
-#### Students, Clients and Real Business Problems
-
-5 February 2026
-
-[Read More](https://business.dcu.ie/students-clients-and-real-business-problems/)
-
-WhatsApp Image 2025 06 25 at 1.46.36 PM
-
-<!-- image -->
-
-#### Exploring Global Finance, Culture, and Leadership at SWUFE, China - Our Journey as DCU Representatives
-
-11 July 2025
-
-[Read More](https://business.dcu.ie/exploring-global-finance-culture-and-leadership-at-swufe-china-our-journey-as-dcu-representatives-2/)
-
-WhatsApp Image 2025 06 25 at 1.48.10 PM
-
-<!-- image -->
-
-#### Exploring Global Finance, Culture, and Leadership at SWUFE, China - Our Journey as DCU Representatives
-
-27 June 2025
-
-[Read More](https://business.dcu.ie/exploring-global-finance-culture-and-leadership-at-swufe-china-our-journey-as-dcu-representatives/)
-
-Practicum Client Launch BS 5th Feb 2025
-
-<!-- image -->
-
-#### DCU Business School Launches the 2025 Practicum Client Projects with 30 Industry Partners
-
-6 February 2025
-
-[Read More](https://business.dcu.ie/dcu-business-school-launches-2025-practicum-client-projects-with-30-industry-partners/)
-
-1728125845001 e1736253859975
-
-<!-- image -->
-
-#### Navigating the Waves of the Bloomberg Global Trading Challenge: The DCU Team's Journey
-
-7 January 2025
-
-[Read More](https://business.dcu.ie/navigating-the-waves-of-the-bloomberg-global-trading-challenge-dcu-teams-journey/)
-
-20240801 DSC06887
-
-<!-- image -->
-
-#### Postgraduate Practicum Projects Provide Real-World Solutions and Industry Experience
-
-23 August 2024
-
-[Read More](https://business.dcu.ie/postgraduate-practicum-projects-provide-real-world-solutions-and-industry-experience/)
-
-DSC 70601 1
-
-<!-- image -->
-
-#### Careers Piece: Pádraic Mackin - Treasury Dealer at AIB &amp; MSc in Finance Alumnus
-
-11 April 2024
-
-[Read More](https://business.dcu.ie/careers-piece-padraic-mackin-treasury-dealer-at-aib-msc-in-finance-alumni/)
-
-Dr. Sandeep Rao Article Banner copy.jpg
-
-<!-- image -->
-
-#### Dr. Sandeep Rao Sheds Light on the Intersection of Finance and Sustainability
-
-9 October 2023
-
-[Read More](https://business.dcu.ie/dr-sandeep-rao-sheds-light-on-the-intersection-of-finance-and-sustainability/)
-
-1694767688128
-
-<!-- image -->
-
-#### Dublin City University Business School and UMass Boston School of Management Join Forces to Elevate Global Education
-
-27 September 2023
-
-[Read More](https://business.dcu.ie/dublin-city-university-business-school-and-umass-boston-school-of-management-join-forces-to-elevate-global-education/)
-
-PG Practicum Projects 28th July 2023 42 scaled e1690893981387
-
-<!-- image -->
-
-#### Practicum Day, the final hurdle for postgraduate students at DCU Business School
-
-1 August 2023
-
-[Read More](https://business.dcu.ie/practicum-day-the-final-hurdle-for-postgraduate-students-at-dcu-business-school/)
-
-Picture1
-
-<!-- image -->
-
-#### Home Away from Home : DCU Campus Residence
-
-25 May 2023
-
-[Read More](https://business.dcu.ie/home-away-from-home-dcu-campus-residence/)
-
-SSS Graphic
-
-<!-- image -->
-
-#### Your Guide to Pursuing Postgraduate Programmes at DCU
-
-23 May 2023
-
-[Read More](https://business.dcu.ie/your-guide-to-pursuing-postgraduate-programmes-at-dcu/)
-
-DCU student ambassador profile picture
-
-<!-- image -->
-
-#### MSc in Finance at DCU
-
-7 February 2023
-
-[Read More](https://business.dcu.ie/msc-in-finance-at-dcu/)
-
-Campus Shot
-
-<!-- image -->
-
-#### DCU Business School Ranks 1st for Citations in Ireland
-
-28 November 2022
-
-[Read More](https://business.dcu.ie/dcu-business-school-ranks-1st-for-citations-in-ireland/)
-
-Eoin Rooney e1649416397371
-
-<!-- image -->
-
-#### A career in Asset Management
-
-8 April 2022
-
-[Read More](https://business.dcu.ie/career-in-asset-management/)
-
-International Students
-
-<!-- image -->
-
-#### The life of an International student at Dublin City University
-
-2 December 2021
-
-[Read More](https://business.dcu.ie/the-life-of-an-international-student-at-dublin-city-university/)
-
-IMG 3335 1
-
-<!-- image -->
-
-#### Balancing a busy schedule whilst studying a masters - Harry Purcell, MSc Finance
-
-19 October 2021
-
-[Read More](https://business.dcu.ie/balancing-a-busy-schedule-whilst-studying-a-masters-harry-purcell-msc-finance/)
-
-## Fees &amp; Requirements
-
 ## Entry Requirements
 
 ### General Entry Requirements
@@ -449,180 +213,8 @@ OR
 
 • International candidates who are non-native speakers of English must satisfy the University of their competency in the English language. Please see link [http://www.dcu.ie/registry/english.shtml](http://www.dcu.ie/registry/english.shtml)
 
-## How to Apply
-
-### Make an Application
-
-To apply for this programme, please click [here.](https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply)
-
-Here is a [quick step by step guide](\sites\default\files\inline-files\How%20to%20Apply_68.pdf) to making an application.
-
-• Provide Academic Transcripts for each and every year of study with English translation, if applicable.
-
-• If applicable, provide evidence of competence in the English language as per DCU entry requirements. Please see link [http://www.dcu.ie/registry/english.shtml.](http://www.dcu.ie/registry/english.shtml.)
-
-• Recognition of Prior Learning (RPL) applicants are required to submit a **cover letter** along with their application under the Transcripts section of the portal, affirming their **intent to apply for RPL** . For more information on RPL see [here](https://www.dcu.ie/recognition-prior-learning) .
-
-**Application Deadlines**
-
-**January Intake**
-
-Applications will be accepted on a rolling basis until the programme is full or until:
-
-January 2027 Applications are now open:
-
-- Closing date for non EU applicants is 4th December 2026.
-- Closing date for EU applicants is 4th December 2026.
-
-**September Intake**
-
-Applications will be accepted on a rolling basis until the programme is full or until:
-
-- Closing date for non-EU applicants is 01 st July 2026
-- Closing date for EU applicants is 31 st July 2026
-
-Note applicants who require a study visa for the purposes of studying at DCU, are advised to apply as early as possible.
-
-**Application Queries**
-
-For EU applicant queries, please visit [https://www.dcu.ie/registry/eu-postgraduate-taught-admissions](https://www.dcu.ie/registry/eu-postgraduate-taught-admissions) or email [postgraduateadmissions@dcu.ie](mailto:postgraduateadmissions@dcu.ie)
-
-For non EU applicant queries, please visit [https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate](https://www.dcu.ie/registry/international-admissions-undergraduate-and-postgraduate) or email [internationaladmissions@dcu.ie](mailto:internationaladmissions@dcu.ie)
-
-**Commencement of Programme**
-
-The programme commences in September 2026 and January 2027.
-
-## Fees &amp; Charges
-
-### Fees Description
-
-All programme fees are per annum and subject to an annual increase.
-
-### EU Status
-
-€11,900
-
-### Non EU fee
-
-€23,000
-
-- Luke Donnelly
-
-<!-- image -->
-
-###### 
-
-Studying at Dublin City University has provided me with the necessary skills and knowledge to progress in my chosen career, the guidance, extra curricular activities and relevant coursework have given me the ability to improve and advance both personally and professionally
-
-DCU Podcast Series
-
-<!-- image -->
-
-### SOCIAL CHANNELS
-
-Facebook
-
-<!-- image -->
-
-Twitter
-
-<!-- image -->
-
-YouTube
-
-<!-- image -->
-
-Instagram
-
-<!-- image -->
-
-### LATEST NEWS
-
-- [**Enhanced Reporting Requirements (ERR) 17 August 2026 - 8:09 am**](https://business.dcu.ie/enhanced-reporting-requirements-err/)
-1779877605436
-
-<!-- image -->
-- [**UNITED AGAINST ONLINE ABUSE COALITION LAUNCHES INTERNATIONAL RESEARCH NETWORK 14 August 2026 - 12:01 pm**](https://business.dcu.ie/united-against-online-abuse-coalition-launches-international-research-network/)
-BenLis FIA UAOA Event 11aug26 456
-
-<!-- image -->
-- [**DCU Business School Alumna Julie Wells Featured in the Business Post 13 August 2026 - 2:57 pm**](https://business.dcu.ie/dcu-business-school-alumna-julie-wells-featured-in-the-business-post/)
-1776965847772
-
-<!-- image -->
-- [**Paul Anderson - Australia, minus a few letters. Finding my creative space in Austria 6 August 2026 - 9:57 am**](https://business.dcu.ie/paul-anderson-australia-minus-a-few-letters-finding-my-creative-space-in-austria/)
-1755762776323
-
-<!-- image -->
-
-### NEED TO FIND OUT MORE?
-
-[DCU main website](https://www.dcu.ie/) [DCU Student APPS](https://www.dcu.ie/iss/Student-My-Page.shtml) [DCU Staff APPS](https://www.dcu.ie/iss/staff-my-page) [Disclaimer](https://www.dcu.ie/disclaimer) [Privacy Policy](https://business.dcu.ie/privacy-policy/) [Cookie Policy](https://business.dcu.ie/cookie-policy-eu/) Subscribe to our Newsletter
-
-Email Address
-
-Subscribe
-
-[MSc Global Management (Digital Disruption)](https://business.dcu.ie/course/msc-global-management/)
-
-msc global management
-
-<!-- image -->
-
-Business School Student Set Up Photography 15th March 2026 1297
-
-<!-- image -->
-
-[MSc in Quantitative Economics for Business and Management (QuEB)](https://business.dcu.ie/course/quantitative-economics/)
-
-Manage Cookie Consent
-
-To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
-
-Functional
-
-- [ ] Functional
-
-Functional
-
-Always active
-
-Preferences
-
-- [ ] Preferences
-
-Preferences
-
-Statistics
-
-- [ ] Statistics
-
-Statistics
-
-Marketing
-
-- [ ] Marketing
-
-Marketing
-
-- [Manage options](#)
-- [Manage services](#)
-- [Manage {vendor\_count} vendors](#)
-- [Read more about these purposes](https://cookiedatabase.org/tcf/purposes/)
-
-Accept
-
-Deny
-
-View preferences
-
-Save preferences
-
-[View preferences](#)
-
-- [{title}](#)
-- [{title}](#)
-- [{title}](#)
-
-Manage consent
+## Official sources
+- [DCU MSc Finance](https://business.dcu.ie/course/finance/)
+- [DCU 2027/28 postgraduate fees](https://www.dcu.ie/fees/postgraduate-fees-2027-28)
+- [DCU 2027 postgraduate prospectus](https://media.dcu.ie/media/DCU-PG-Prospectus-2027/41/)
+- [DCU Business School international scholarship](https://www.dcu.ie/scholarships)
