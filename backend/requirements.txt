@@ -6,3 +6,4 @@ langchain-google-genai
 langchain-core
 python-dotenv
 langsmith
+langchain-openai

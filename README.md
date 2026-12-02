@@ -2,7 +2,7 @@
 
 UniInfo is a source-grounded assistant for exploring postgraduate programs at Irish universities. It retrieves information for the selected program and answers questions about published requirements, fees, modules, and other course details.
 
-This rebuild uses a React frontend, a FastAPI backend, Pinecone for retrieval, and Gemini for answer generation.
+This rebuild uses a React frontend, a FastAPI backend, Pinecone for retrieval, and a three-provider LLM fallback chain: Gemini, Groq, then OpenRouter.
 
 ## What it does
 
@@ -31,12 +31,22 @@ React + Vite
 FastAPI
     ├── programs.json: program catalog and selected program details
     ├── Pinecone: semantic retrieval filtered by university_id + program_id
-    └── Gemini: answer from retrieved excerpts, with configured model fallbacks
+    └── LLM fallback chain: Gemini → Groq → OpenRouter
              │
              └── Returns answer, status, and official source links
 ```
 
 The Pinecone index uses its integrated embedding model on the `chunk_text` field. The app uses semantic similarity search; it does not currently use BM25 or hybrid retrieval.
+
+## LLM fallback order
+
+The answer-generation chain uses one model from each provider, in this order:
+
+1. Gemini: `gemini-3.5-flash-lite`
+2. Groq: `openai/gpt-oss-120b`
+3. OpenRouter: `nvidia/nemotron-3-ultra-550b-a55b:free`
+
+If a provider call fails, LangChain tries the next configured model. Set `GOOGLE_API_KEY`, `GROQ_API_KEY`, and `OPENROUTER_API_KEY` in the backend environment. This is a multi-provider LLM fallback chain for text answers.
 
 The browser holds the conversation during the current page session and sends up to the last six turns with each question. There are no user accounts or server-side saved chats. Changing the selected university or program resets the conversation.
 
@@ -45,7 +55,7 @@ The browser holds the conversation during the current page session and sends up 
 - **Frontend:** React, Vite, JavaScript, CSS
 - **Backend:** Python, FastAPI, Pydantic, Uvicorn
 - **Retrieval:** Pinecone integrated embeddings and metadata filters
-- **Answer generation:** Gemini through LangChain
+- **Answer generation:** Gemini, Groq, and OpenRouter through LangChain, tried in fallback order
 - **Optional tracing:** LangSmith
 
 ## Repository layout
@@ -53,7 +63,7 @@ The browser holds the conversation during the current page session and sends up 
 ```text
 UniInfo/
 ├── backend/
-│   ├── chat.py              # retrieval context, Gemini prompt, model fallback
+│   ├── chat.py              # retrieval context, prompt, multi-provider model fallback
 │   ├── ingest.py            # preview and upload curated Markdown to Pinecone
 │   ├── main.py              # health, program-list, and chat API endpoints
 │   ├── pinecone_store.py    # Pinecone connection, filtered search, record updates
@@ -83,7 +93,7 @@ UniInfo/
 - Python 3.10 or later
 - Node.js and npm
 - A Pinecone index
-- A Google AI API key for Gemini
+- API keys for Google AI (Gemini), Groq, and OpenRouter
 
 ## API endpoints
 

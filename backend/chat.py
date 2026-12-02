@@ -1,12 +1,13 @@
-import logging
 import os
 
+from pydantic import SecretStr
+from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_openai import ChatOpenAI
 
 from pinecone_store import search_program
 
-logger = logging.getLogger("uniinfo.chat")
 
 SYSTEM_PROMPT = """You are UniInfo, an assistant for postgraduate program information.
 
@@ -28,13 +29,7 @@ Source excerpts:
 
 
 def answer_question(question, recent_turns, program):
-    recent = "\n".join(
-        f"{turn['role'].upper()}: {turn['content'][:1500]}"
-        for turn in recent_turns[-6:]
-        if turn["role"] in {"user", "assistant"}
-    )
-    retrieval_query = f"{recent}\nCurrent question: {question}" if recent else question
-    excerpts = search_program(retrieval_query, program)
+    excerpts = search_program(question, program)
     if not excerpts:
         return {
             "answer": "I couldn't find enough information in this program's indexed sources to answer confidently.",
@@ -48,14 +43,13 @@ def answer_question(question, recent_turns, program):
         context.append(f"[{number}]\n{excerpt['text']}")
         citations.append({"number": number, "source_url": excerpt["source_url"]})
 
-    api_key = os.getenv("GOOGLE_API_KEY")
-    if not api_key:
-        raise RuntimeError("Gemini is not configured. Set GOOGLE_API_KEY on the backend.")
-    system_message = SystemMessage(content=SYSTEM_PROMPT.format(
-        university=program["university"],
-        program=program["program"],
-        context="\n\n".join(context),
-    ))
+    system_message = SystemMessage(
+        content=SYSTEM_PROMPT.format(
+            university=program["university"],
+            program=program["program"],
+            context="\n\n".join(context),
+        )
+    )
     history_messages = []
     for turn in recent_turns[-6:]:
         content = turn["content"][:1500]
@@ -65,64 +59,53 @@ def answer_question(question, recent_turns, program):
             history_messages.append(AIMessage(content=content))
     messages = [system_message, *history_messages, HumanMessage(content=question)]
 
-    primary_model = "gemini-3.5-flash-lite"
-    fallback_models = [
-        "gemini-3.6-flash",
-        "gemini-3.8-flash",
-        "gemini-3.1-flash-lite",
-        "gemini-4-hydrogen",
-    ]
-    fallback_models = [name for name in fallback_models if name != primary_model]
-    model_names = list(dict.fromkeys([primary_model, *fallback_models]))
-    answer = None
-    last_error = None
-    for model_name in model_names:
-        model = ChatGoogleGenerativeAI(
-            model=model_name,
-            google_api_key=api_key,
+
+    google_api_key = os.getenv("GOOGLE_API_KEY")
+    groq_api_key = os.getenv("GROQ_API_KEY")
+    openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
+
+    if not google_api_key:
+        raise RuntimeError("Set GOOGLE_API_KEY.")
+    if not groq_api_key:
+        raise RuntimeError("Set GROQ_API_KEY.")
+    if not openrouter_api_key:
+        raise RuntimeError("Set OPENROUTER_API_KEY.")
+
+    llms: list[BaseChatModel] = [
+        ChatGoogleGenerativeAI(
+            model="gemini-3.5-flash-lite",
+            google_api_key=google_api_key,
             temperature=0,
-            max_tokens=1200,
-            request_timeout=12,
-            retries=0,
+        ),
+        ChatOpenAI(
+            model="openai/gpt-oss-120b",
+            api_key=SecretStr(groq_api_key),
+            base_url="https://api.groq.com/openai/v1",
+            temperature=0,
+        ),
+        ChatOpenAI(
+            model="nvidia/nemotron-3-ultra-550b-a55b:free",
+            api_key=SecretStr(openrouter_api_key),
+            base_url="https://openrouter.ai/api/v1",
+            temperature=0,
         )
-        try:
-            answer = model.invoke(messages)
-            break
-        except Exception as error:
-            status = getattr(error, "code", None)
-            is_timeout = isinstance(error, TimeoutError) or "timeout" in type(error).__name__.lower()
-            can_fallback = is_timeout or status in {404, 408, 429, 500, 502, 503, 504}
-            if not can_fallback:
-                raise
-            last_error = error
-            logger.warning("Gemini model %s failed (%s); trying the next configured model", model_name, status or type(error).__name__)
-    if answer is None:
-        if last_error is not None:
-            raise last_error
-        raise RuntimeError("No Gemini models are configured.")
+    ]
+
+    llm = llms[0].with_fallbacks(llms[1:])
+    answer = llm.invoke(messages)
+
     content = answer.content
-    if isinstance(content, str):
-        answer_text = content
-    elif isinstance(content, list):
-        # Gemini 2.5 can return text blocks alongside signature or thought
-        # metadata. Only send user-facing text blocks to the frontend.
-        text_parts = []
-        for block in content:
-            if isinstance(block, str):
-                text_parts.append(block)
-            elif isinstance(block, dict):
-                block_text = block.get("text")
-                if (
-                    isinstance(block_text, str)
-                    and block.get("type") in {None, "text", "output_text"}
-                    and not block.get("thought")
-                ):
-                    text_parts.append(block_text)
-            else:
-                block_text = getattr(block, "text", None)
-                if isinstance(block_text, str):
-                    text_parts.append(block_text)
-        answer_text = "\n".join(part for part in text_parts if part.strip())
+    if isinstance(content, list):
+        answer_text = "\n".join(
+            block if isinstance(block, str) else block.get("text", "")
+            for block in content
+            if isinstance(block, str)
+            or (
+                isinstance(block, dict)
+                and block.get("type") in {None, "text", "output_text"}
+                and not block.get("thought")
+            )
+        )
     else:
         answer_text = str(content)
     return {"answer": answer_text, "status": "answered", "citations": citations}
